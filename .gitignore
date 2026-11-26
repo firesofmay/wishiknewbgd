@@ -1,0 +1,24 @@
+# Secrets and environment (never commit)
+secrets/
+.env
+.env.*
+!.env.example
+
+# Dependencies and local tooling
+node_modules/
+.vercel/
+.DS_Store
+
+# Private archives and reviews (never commit)
+wa_review/
+telegram/
+screenshots/
+screenshots_*/
+
+# Deploy and build intermediates
+**/b64/
+*.b64
+deploy_*_b64/
+og_build/
+cafes_build/
+perf/

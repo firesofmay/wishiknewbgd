@@ -1,0 +1,466 @@
+{
+  "regions": [
+    "sin1"
+  ],
+  "functions": {
+    "api/**/*.js": {
+      "regions": [
+        "sin1"
+      ]
+    }
+  },
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/indian-makers",
+      "destination": "/publishers-and-makers",
+      "permanent": true
+    },
+    {
+      "source": "/indian-makers.html",
+      "destination": "/publishers-and-makers",
+      "permanent": true
+    },
+    {
+      "source": "/makers",
+      "destination": "/make-your-game",
+      "permanent": true
+    },
+    {
+      "source": "/makers.html",
+      "destination": "/make-your-game",
+      "permanent": true
+    },
+    {
+      "source": "/make",
+      "destination": "/make-your-game",
+      "permanent": true
+    },
+    {
+      "source": "/make.html",
+      "destination": "/make-your-game",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers",
+      "destination": "/make-your-game",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturers.html",
+      "destination": "/make-your-game",
+      "permanent": true
+    },
+    {
+      "source": "/publishers",
+      "destination": "/world-publishers",
+      "permanent": true
+    },
+    {
+      "source": "/publishers.html",
+      "destination": "/world-publishers",
+      "permanent": true
+    },
+    {
+      "source": "/designers",
+      "destination": "/world-designers",
+      "permanent": true
+    },
+    {
+      "source": "/designers.html",
+      "destination": "/world-designers",
+      "permanent": true
+    },
+    {
+      "source": "/follow",
+      "destination": "/creators",
+      "permanent": true
+    },
+    {
+      "source": "/follow.html",
+      "destination": "/creators",
+      "permanent": true
+    },
+    {
+      "source": "/creators-and-media",
+      "destination": "/creators",
+      "permanent": true
+    },
+    {
+      "source": "/creators-and-media.html",
+      "destination": "/creators",
+      "permanent": true
+    },
+    {
+      "source": "/buy",
+      "destination": "/where-to-buy",
+      "permanent": true
+    },
+    {
+      "source": "/buy.html",
+      "destination": "/where-to-buy",
+      "permanent": true
+    },
+    {
+      "source": "/stores",
+      "destination": "/where-to-buy",
+      "permanent": true
+    },
+    {
+      "source": "/stores.html",
+      "destination": "/where-to-buy",
+      "permanent": true
+    },
+    {
+      "source": "/games",
+      "destination": "/indian-games",
+      "permanent": true
+    },
+    {
+      "source": "/games.html",
+      "destination": "/indian-games",
+      "permanent": true
+    },
+    {
+      "source": "/india-games",
+      "destination": "/indian-games",
+      "permanent": true
+    },
+    {
+      "source": "/india-games.html",
+      "destination": "/indian-games",
+      "permanent": true
+    },
+    {
+      "source": "/india-designers",
+      "destination": "/indian-designers",
+      "permanent": true
+    },
+    {
+      "source": "/india-designers.html",
+      "destination": "/indian-designers",
+      "permanent": true
+    },
+    {
+      "source": "/india-makers",
+      "destination": "/publishers-and-makers",
+      "permanent": true
+    },
+    {
+      "source": "/india-makers.html",
+      "destination": "/publishers-and-makers",
+      "permanent": true
+    },
+    {
+      "source": "/india-publishers",
+      "destination": "/publishers-and-makers",
+      "permanent": true
+    },
+    {
+      "source": "/india-publishers.html",
+      "destination": "/publishers-and-makers",
+      "permanent": true
+    },
+    {
+      "source": "/directory",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/directory.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/news",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/news.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/newsletter",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/newsletter.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/issue-0",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/issue-0.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/library",
+      "destination": "/start-here",
+      "permanent": true
+    },
+    {
+      "source": "/library.html",
+      "destination": "/start-here",
+      "permanent": true
+    },
+    {
+      "source": "/resources",
+      "destination": "/start-here",
+      "permanent": true
+    },
+    {
+      "source": "/resources.html",
+      "destination": "/start-here",
+      "permanent": true
+    },
+    {
+      "source": "/gotchas",
+      "destination": "/start-here",
+      "permanent": true
+    },
+    {
+      "source": "/gotchas.html",
+      "destination": "/start-here",
+      "permanent": true
+    },
+    {
+      "source": "/series",
+      "destination": "/start-here",
+      "permanent": true
+    },
+    {
+      "source": "/series.html",
+      "destination": "/start-here",
+      "permanent": true
+    },
+    {
+      "source": "/events.html",
+      "destination": "/events",
+      "permanent": true
+    },
+    {
+      "source": "/groups.html",
+      "destination": "/groups",
+      "permanent": true
+    },
+    {
+      "source": "/indian-games.html",
+      "destination": "/indian-games",
+      "permanent": true
+    },
+    {
+      "source": "/indian-designers.html",
+      "destination": "/indian-designers",
+      "permanent": true
+    },
+    {
+      "source": "/where-to-buy.html",
+      "destination": "/where-to-buy",
+      "permanent": true
+    },
+    {
+      "source": "/submit.html",
+      "destination": "/submit",
+      "permanent": true
+    },
+    {
+      "source": "/edit.html",
+      "destination": "/edit",
+      "permanent": true
+    },
+    {
+      "source": "/admin.html",
+      "destination": "/admin",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/start-here.html",
+      "destination": "/start-here",
+      "permanent": true
+    },
+    {
+      "source": "/india.html",
+      "destination": "/india",
+      "permanent": true
+    },
+    {
+      "source": "/:p(article-.*|series-.*).html",
+      "destination": "/start-here",
+      "permanent": true
+    },
+    {
+      "source": "/:p(article-.*|series-.*)",
+      "destination": "/start-here",
+      "permanent": true
+    },
+    {
+      "source": "/open-data",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/cafes",
+      "destination": "/community/cafes",
+      "permanent": true
+    },
+    {
+      "source": "/board-game-cafes",
+      "destination": "/community/cafes",
+      "permanent": true
+    },
+    {
+      "source": "/community/cafes/the-board-game-castle",
+      "destination": "/community/cafes/castle-of-games",
+      "permanent": true
+    },
+    {
+      "source": "/community/cafes/",
+      "destination": "/community/cafes",
+      "permanent": true
+    },
+    {
+      "source": "/:dir(content|data|seed|scripts)/:rest*",
+      "destination": "/404",
+      "permanent": false
+    },
+    {
+      "source": "/lib/:f(migrate_.*|community_links\\.js)",
+      "destination": "/404",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/page?p=index"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/data?f=sitemap"
+    },
+    {
+      "source": "/events.ics",
+      "destination": "/api/ics"
+    },
+    {
+      "source": "/data.json",
+      "destination": "/api/data?f=json"
+    },
+    {
+      "source": "/data.csv",
+      "destination": "/api/data?f=csv"
+    },
+    {
+      "source": "/search-index.json",
+      "destination": "/api/data?f=index"
+    },
+    {
+      "source": "/:p(indian-games|indian-designers|artists-and-illustrators|publishers-and-makers|make-your-game|where-to-buy|events|groups|creators|world-publishers|world-designers)/:slug",
+      "destination": "/api/page?p=:p&slug=:slug"
+    },
+    {
+      "source": "/:p(indian-games|indian-designers|artists-and-illustrators|publishers-and-makers|make-your-game|where-to-buy|events|groups|creators|world-publishers|world-designers|india|meet-people|world|start-here|about|changes|search|submit|edit|admin|menu)",
+      "destination": "/api/page?p=:p"
+    },
+    {
+      "source": "/community",
+      "destination": "/api/page?p=community"
+    },
+    {
+      "source": "/community/cafes",
+      "destination": "/api/page?p=cafes"
+    },
+    {
+      "source": "/community/cafes/:slug",
+      "destination": "/api/page?p=cafes&slug=:slug"
+    },
+    {
+      "source": "/:path((?!api/|assets/|css/|js/|images/).*)",
+      "destination": "/api/page?p=404"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/api/admin/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/assets/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/js/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(data.json|data.csv|search-index.json)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ]
+}

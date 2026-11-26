@@ -1,0 +1,372 @@
+
+
+<div style="display:flex;flex-direction:column">
+<header style="background:#FBF9F4;border-bottom:1px solid #D9D0BE">
+<div class="wrap" style="display:flex;align-items:center;gap:24px;min-height:76px;flex-wrap:wrap">
+<a href="Main.html" style="display:flex;gap:10px;align-items:center;text-decoration:none;color:#1D1A17;flex:none">[svg]<span style="display:flex;flex-direction:column;line-height:1.05">
+<span class="serif" style="font-size:22px">Wish I Knew</span>
+<span style="font-size:10px;font-weight:600;letter-spacing:.16em;color:#5A5249">BOARD GAME DESIGN</span>
+</span>
+</a>
+<nav aria-label="Main" style="display:flex;gap:2px;flex-wrap:wrap">
+<a class="navbtn" href="#" style="--dye:#D79F27">
+<span style="width:8px;height:8px;border-radius:1px;background:#D79F27;display:inline-block">
+</span>Start here</a>
+<a class="navbtn cur" href="#" style="--dye:#A3392B">
+<span style="width:8px;height:8px;border-radius:1px;background:#A3392B;display:inline-block">
+</span>India[svg]</a>
+<a class="navbtn" href="#" style="--dye:#22427A">
+<span style="width:8px;height:8px;border-radius:1px;background:#22427A;display:inline-block">
+</span>Meet people[svg]</a>
+<a class="navbtn" href="#" style="--dye:#545E2A">
+<span style="width:8px;height:8px;border-radius:1px;background:#545E2A;display:inline-block">
+</span>World[svg]</a>
+</nav>
+<div style="flex:1">
+</div>
+<button type="button" style="font:inherit;font-size:15px;color:#5A5249;background:#F3EEE3;border:1px solid #D9D0BE;border-radius:6px;padding:0 10px 0 12px;min-height:44px;width:200px;display:flex;align-items:center;gap:8px;cursor:pointer;text-align:left">[svg]<span style="flex:1">Search</span>
+<kbd style="font:inherit;font-size:12px;border:1px solid #D9D0BE;border-radius:3px;padding:0 6px;background:#FBF9F4">Ctrl K</kbd>
+</button>
+<a class="btn" href="#">Suggest an entry</a>
+</div>
+</header>
+<main class="wrap" style="padding-top:40px;display:flex;flex-direction:column;gap:28px">
+<nav aria-label="Breadcrumb" style="font-size:13px;display:flex;gap:6px;color:#5A5249">
+<a href="Main.html">Home</a>
+<span>/</span>
+<a href="#">India</a>
+<span>/</span>
+<span aria-current="page">Games</span>
+</nav>
+<div style="display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap">
+<span style="width:56px;height:56px;border-radius:4px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>
+<div style="display:flex;flex-direction:column;gap:10px;flex:1 1 480px">
+<h1 class="serif" style="font-size:44px;line-height:1.1">Board games by Indian designers</h1>
+<p class="soft" style="font-size:18px;max-width:62ch">Published, crowdfunded or on preorder. Each game links to its designer, publisher and a price check across Indian stores.</p>
+<p style="font-size:13px" class="soft">42 games · each checked by hand · <a href="#">Suggest a game</a>
+</p>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start">
+<aside style="flex:1 1 220px;max-width:260px;display:flex;flex-direction:column;gap:24px;padding:20px;border:1px solid #D9D0BE;border-radius:6px;background:#FBF9F4">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<h2 style="font-size:15px;font-weight:600">Filters</h2>
+<a href="#" style="font-size:13px">Clear</a>
+</div>
+<fieldset style="border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:2px">
+<legend style="font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5249;margin-bottom:6px">Type</legend>
+<label style="display:flex;align-items:center;gap:10px;font-size:14px;min-height:36px;cursor:pointer">
+<input type="checkbox"  style="width:18px;height:18px;accent-color:#1D1A17">
+<span style="flex:1">Card game</span>
+</label>
+<label style="display:flex;align-items:center;gap:10px;font-size:14px;min-height:36px;cursor:pointer">
+<input type="checkbox"  style="width:18px;height:18px;accent-color:#1D1A17">
+<span style="flex:1">Family</span>
+</label>
+<label style="display:flex;align-items:center;gap:10px;font-size:14px;min-height:36px;cursor:pointer">
+<input type="checkbox"  style="width:18px;height:18px;accent-color:#1D1A17">
+<span style="flex:1">Party</span>
+</label>
+<label style="display:flex;align-items:center;gap:10px;font-size:14px;min-height:36px;cursor:pointer">
+<input type="checkbox"  style="width:18px;height:18px;accent-color:#1D1A17">
+<span style="flex:1">Strategy</span>
+</label>
+<label style="display:flex;align-items:center;gap:10px;font-size:14px;min-height:36px;cursor:pointer">
+<input type="checkbox"  style="width:18px;height:18px;accent-color:#1D1A17">
+<span style="flex:1">Heavy</span>
+</label>
+<label style="display:flex;align-items:center;gap:10px;font-size:14px;min-height:36px;cursor:pointer">
+<input type="checkbox"  style="width:18px;height:18px;accent-color:#1D1A17">
+<span style="flex:1">Two-player</span>
+</label>
+</fieldset>
+<fieldset style="border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:2px">
+<legend style="font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5249;margin-bottom:6px">How it was released</legend>
+<label style="display:flex;align-items:center;gap:10px;font-size:14px;min-height:36px;cursor:pointer">
+<input type="checkbox"  style="width:18px;height:18px;accent-color:#1D1A17">
+<span style="flex:1">Crowdfunded</span>
+</label>
+<label style="display:flex;align-items:center;gap:10px;font-size:14px;min-height:36px;cursor:pointer">
+<input type="checkbox"  style="width:18px;height:18px;accent-color:#1D1A17">
+<span style="flex:1">Print and play</span>
+</label>
+</fieldset>
+<div style="display:flex;flex-direction:column;gap:8px">
+<label for="pl" style="font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5249">Players</label>
+<select id="pl" style="font:inherit;font-size:14px;min-height:44px;border:1px solid #D9D0BE;border-radius:6px;padding:0 10px;background:#FBF9F4">
+<option>Any</option>
+<option>2</option>
+<option>3 to 4</option>
+<option>5 or more</option>
+</select>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<label for="pb" style="font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5249">Publisher</label>
+<select id="pb" style="font:inherit;font-size:14px;min-height:44px;border:1px solid #D9D0BE;border-radius:6px;padding:0 10px;background:#FBF9F4">
+<option>All publishers</option>
+<option>Mozaic Games</option>
+<option>Zenwood Games</option>
+<option>Kheo Games</option>
+</select>
+</div>
+</aside>
+<div style="flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+<div style="flex:1 1 260px;display:flex;align-items:center;gap:8px;background:#FBF9F4;border:1px solid #D9D0BE;border-radius:6px;padding:0 12px;min-height:44px">[svg]<label for="s" style="position:absolute;left:-9999px">Search games</label>
+<input id="s" type="search" placeholder="Search games, designers, publishers" style="font:inherit;font-size:15px;border:0;outline:0;flex:1;background:transparent;min-width:0">
+</div>
+<label for="so" class="soft" style="font-size:14px">Sort</label>
+<select id="so" style="font:inherit;font-size:14px;min-height:44px;border:1px solid #D9D0BE;border-radius:6px;padding:0 10px;background:#FBF9F4">
+<option>Newest first</option>
+<option>A to Z</option>
+<option>Publisher</option>
+</select>
+</div>
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<button class="chip on" type="button">All 42</button>
+<button class="chip" type="button">New in 2026</button>
+<button class="chip" type="button">Available now</button>
+<button class="chip" type="button">On preorder</button>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:18px">
+<article class="card" style="overflow:hidden;display:flex;flex-direction:column">
+<div style="aspect-ratio:4/3">
+<div class="pat-madder-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Kantara: Spirits of the Forest</span>
+</div>
+</div>
+<div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+<p class="soft" style="font-size:13px">2026 · Mozaic Games with Hombale Films</p>
+<h3 style="font-size:17px;font-weight:600;line-height:1.25">
+<a href="#" style="color:#1D1A17;text-decoration:none">Kantara: Spirits of the Forest</a>
+</h3>
+<p style="font-size:14px">by <a href="#">Phalgun Polepalli</a>
+</p>
+<div style="display:flex;gap:4px;flex-wrap:wrap">
+<span class="pill">card game</span>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px">
+<a class="lnk" href="#">Compare prices [svg]</a>
+<a href="#" style="font-size:12px;font-weight:600;color:#5A5249;text-decoration:none;border:1px solid #D9D0BE;border-radius:6px;padding:4px 9px" aria-label="Edit Kantara: Spirits of the Forest">Edit</a>
+</div>
+</div>
+</article>
+<article class="card" style="overflow:hidden;display:flex;flex-direction:column">
+<div style="aspect-ratio:4/3">
+<div class="pat-indigo-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Pookalam: The King's Welcome</span>
+</div>
+</div>
+<div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+<p class="soft" style="font-size:13px">2026 · Non Zero Games</p>
+<h3 style="font-size:17px;font-weight:600;line-height:1.25">
+<a href="#" style="color:#1D1A17;text-decoration:none">Pookalam: The King's Welcome</a>
+</h3>
+<p style="font-size:14px">by <a href="#">Non Zero Games</a>
+</p>
+<div style="display:flex;gap:4px;flex-wrap:wrap">
+<span class="pill">family</span>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px">
+<a class="lnk" href="#">Compare prices [svg]</a>
+<a href="#" style="font-size:12px;font-weight:600;color:#5A5249;text-decoration:none;border:1px solid #D9D0BE;border-radius:6px;padding:4px 9px" aria-label="Edit Pookalam: The King's Welcome">Edit</a>
+</div>
+</div>
+</article>
+<article class="card" style="overflow:hidden;display:flex;flex-direction:column">
+<div style="aspect-ratio:4/3">
+<div class="pat-haldi-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Furry Pawlitics</span>
+</div>
+</div>
+<div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+<p class="soft" style="font-size:13px">2026 · Mozaic Games</p>
+<h3 style="font-size:17px;font-weight:600;line-height:1.25">
+<a href="#" style="color:#1D1A17;text-decoration:none">Furry Pawlitics</a>
+</h3>
+<p style="font-size:14px">by <a href="#">Phalgun Polepalli</a>
+</p>
+<div style="display:flex;gap:4px;flex-wrap:wrap">
+<span class="pill">card game</span>
+<span class="pill">family</span>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px">
+<a class="lnk" href="#">Compare prices [svg]</a>
+<a href="#" style="font-size:12px;font-weight:600;color:#5A5249;text-decoration:none;border:1px solid #D9D0BE;border-radius:6px;padding:4px 9px" aria-label="Edit Furry Pawlitics">Edit</a>
+</div>
+</div>
+</article>
+<article class="card" style="overflow:hidden;display:flex;flex-direction:column">
+<div style="aspect-ratio:4/3">
+<div class="pat-harda-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Frootokri</span>
+</div>
+</div>
+<div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+<p class="soft" style="font-size:13px">2026 · Triceria Games</p>
+<h3 style="font-size:17px;font-weight:600;line-height:1.25">
+<a href="#" style="color:#1D1A17;text-decoration:none">Frootokri</a>
+</h3>
+<p style="font-size:14px">by <a href="#">Purnank Jain</a>
+</p>
+<div style="display:flex;gap:4px;flex-wrap:wrap">
+<span class="pill">card game</span>
+<span class="pill">family</span>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px">
+<a class="lnk" href="#">Compare prices [svg]</a>
+<a href="#" style="font-size:12px;font-weight:600;color:#5A5249;text-decoration:none;border:1px solid #D9D0BE;border-radius:6px;padding:4px 9px" aria-label="Edit Frootokri">Edit</a>
+</div>
+</div>
+</article>
+<article class="card" style="overflow:hidden;display:flex;flex-direction:column">
+<div style="aspect-ratio:4/3">
+<div class="pat-madder-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Tycoon: India 1981</span>
+</div>
+</div>
+<div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+<p class="soft" style="font-size:13px">2025 · Zenwood Games</p>
+<h3 style="font-size:17px;font-weight:600;line-height:1.25">
+<a href="Game.html" style="color:#1D1A17;text-decoration:none">Tycoon: India 1981</a>
+</h3>
+<p style="font-size:14px">by <a href="#">Sidhant Chand</a>
+</p>
+<div style="display:flex;gap:4px;flex-wrap:wrap">
+<span class="pill">heavy</span>
+<span class="pill">crowdfunded</span>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px">
+<a class="lnk" href="#">Compare prices [svg]</a>
+<a href="#" style="font-size:12px;font-weight:600;color:#5A5249;text-decoration:none;border:1px solid #D9D0BE;border-radius:6px;padding:4px 9px" aria-label="Edit Tycoon: India 1981">Edit</a>
+</div>
+</div>
+</article>
+<article class="card" style="overflow:hidden;display:flex;flex-direction:column">
+<div style="aspect-ratio:4/3">
+<div class="pat-indigo-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Traders of Muziris</span>
+</div>
+</div>
+<div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+<p class="soft" style="font-size:13px">2025 · IBGDC (print and play)</p>
+<h3 style="font-size:17px;font-weight:600;line-height:1.25">
+<a href="#" style="color:#1D1A17;text-decoration:none">Traders of Muziris</a>
+</h3>
+<p style="font-size:14px">by <a href="#">Deepak Muraleedharan</a>
+</p>
+<div style="display:flex;gap:4px;flex-wrap:wrap">
+<span class="pill">print and play</span>
+<span class="pill">crowdfunded</span>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px">
+<a class="lnk" href="#">Compare prices [svg]</a>
+<a href="#" style="font-size:12px;font-weight:600;color:#5A5249;text-decoration:none;border:1px solid #D9D0BE;border-radius:6px;padding:4px 9px" aria-label="Edit Traders of Muziris">Edit</a>
+</div>
+</div>
+</article>
+<article class="card" style="overflow:hidden;display:flex;flex-direction:column">
+<div style="aspect-ratio:4/3">
+<div class="pat-haldi-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Lakshadweep</span>
+</div>
+</div>
+<div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+<p class="soft" style="font-size:13px">2023 · Luma World</p>
+<h3 style="font-size:17px;font-weight:600;line-height:1.25">
+<a href="#" style="color:#1D1A17;text-decoration:none">Lakshadweep</a>
+</h3>
+<p style="font-size:14px">by <a href="#">Sidhant Chand</a>
+</p>
+<div style="display:flex;gap:4px;flex-wrap:wrap">
+<span class="pill">two-player</span>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px">
+<a class="lnk" href="#">Compare prices [svg]</a>
+<a href="#" style="font-size:12px;font-weight:600;color:#5A5249;text-decoration:none;border:1px solid #D9D0BE;border-radius:6px;padding:4px 9px" aria-label="Edit Lakshadweep">Edit</a>
+</div>
+</div>
+</article>
+<article class="card" style="overflow:hidden;display:flex;flex-direction:column">
+<div style="aspect-ratio:4/3">
+<div class="pat-harda-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Karigar-e-Taj</span>
+</div>
+</div>
+<div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+<p class="soft" style="font-size:13px">2023 · Mozaic Games</p>
+<h3 style="font-size:17px;font-weight:600;line-height:1.25">
+<a href="#" style="color:#1D1A17;text-decoration:none">Karigar-e-Taj</a>
+</h3>
+<p style="font-size:14px">by <a href="#">Amit Ghadge, Phalgun Polepalli</a>
+</p>
+<div style="display:flex;gap:4px;flex-wrap:wrap">
+<span class="pill">strategy</span>
+<span class="pill">crowdfunded</span>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px">
+<a class="lnk" href="#">Compare prices [svg]</a>
+<a href="#" style="font-size:12px;font-weight:600;color:#5A5249;text-decoration:none;border:1px solid #D9D0BE;border-radius:6px;padding:4px 9px" aria-label="Edit Karigar-e-Taj">Edit</a>
+</div>
+</div>
+</article>
+<article class="card" style="overflow:hidden;display:flex;flex-direction:column">
+<div style="aspect-ratio:4/3">
+<div class="pat-madder-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Athangudi: Artisans of Chettinad</span>
+</div>
+</div>
+<div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1">
+<p class="soft" style="font-size:13px">2022 · XOtoXO Games</p>
+<h3 style="font-size:17px;font-weight:600;line-height:1.25">
+<a href="#" style="color:#1D1A17;text-decoration:none">Athangudi: Artisans of Chettinad</a>
+</h3>
+<p style="font-size:14px">by <a href="#">Girin Nayak</a>
+</p>
+<div style="display:flex;gap:4px;flex-wrap:wrap">
+<span class="pill">family</span>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px">
+<a class="lnk" href="#">Compare prices [svg]</a>
+<a href="#" style="font-size:12px;font-weight:600;color:#5A5249;text-decoration:none;border:1px solid #D9D0BE;border-radius:6px;padding:4px 9px" aria-label="Edit Athangudi: Artisans of Chettinad">Edit</a>
+</div>
+</div>
+</article>
+</div>
+<div style="display:flex;justify-content:center;padding-top:8px">
+<button class="btn ghost" type="button">Show 33 more games</button>
+</div>
+</div>
+</div>
+</main>
+<footer style="margin-top:96px">
+<div class="pat-madder-sm" style="height:30px;border-top:1px solid #D9D0BE">
+</div>
+<div style="background:#1D1A17;color:#D8D0C2">
+<div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:32px;padding-top:44px;padding-bottom:44px;font-size:15px">
+<div style="display:flex;flex-direction:column;gap:10px;grid-column:span 2">
+<span style="display:flex;gap:10px;align-items:center">[svg]<span class="serif" style="font-size:22px;color:#F3EEE3">Wish I Knew</span>
+</span>
+<p>A starting map of the board game design world, written from India. Public information only. Every entry shows when it was last checked.</p>
+<p>Missing someone, or something out of date? <a href="#" style="color:#D79F27">Suggest an entry</a> or press Edit on any page.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<p style="color:#F3EEE3;font-weight:600">The site</p>
+<a href="#" style="color:#D8D0C2">About and how entries are chosen</a>
+<a href="#" style="color:#D8D0C2">What changed</a>
+<a href="#" style="color:#D8D0C2">Open data (JSON, CSV)</a>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<p style="color:#F3EEE3;font-weight:600">Follow</p>
+<a href="https://www.instagram.com/wishiknewbgd/" style="color:#D8D0C2">Instagram</a>
+<a href="https://x.com/wishiknewbgd" style="color:#D8D0C2">X</a>
+<a href="https://www.youtube.com/@wishiknewbgd" style="color:#D8D0C2">YouTube</a>
+<p style="margin-top:6px">Made by Mayank Jain, <a href="https://www.instagram.com/firesofmay/" style="color:#D79F27">@firesofmay</a>
+</p>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

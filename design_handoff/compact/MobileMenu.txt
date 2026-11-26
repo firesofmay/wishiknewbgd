@@ -1,0 +1,82 @@
+
+
+<div style="width:390px;height:844px;background:rgba(29,26,23,.5);display:flex;flex-direction:column;justify-content:flex-end">
+<div role="dialog" aria-label="Menu" style="background:#FBF9F4;border-radius:20px 20px 0 0;padding:6px 20px 16px;display:flex;flex-direction:column;max-height:820px">
+<span aria-hidden="true" style="width:40px;height:4px;border-radius:2px;background:#D9D0BE;align-self:center;margin:4px 0 8px">
+</span>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+<b style="font-size:17px">Menu</b>
+<a href="MobileHome.html" aria-label="Close menu" style="width:44px;height:44px;border-radius:6px;border:1px solid #D9D0BE;display:grid;place-items:center;color:#1D1A17">[svg]</a>
+</div>
+<div style="display:flex;flex-direction:column;padding:12px 0;border-top:1px solid #D9D0BE">
+<p class="kicker" style="margin-bottom:4px">Start here</p>
+<a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500">
+<span style="width:28px;flex:none">
+</span>
+<span style="flex:1">The designer path</span>
+</a>
+<a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500">
+<span style="width:28px;flex:none">
+</span>
+<span style="flex:1">Glossary and FAQ</span>
+</a>
+</div>
+<div style="display:flex;flex-direction:column;padding:12px 0;border-top:1px solid #D9D0BE">
+<p class="kicker" style="margin-bottom:4px">India</p>
+<a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500">
+<span style="width:28px;height:28px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="flex:1">Games</span>
+<span class="soft" style="font-size:13px">42</span>
+</a>
+<a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500">
+<span style="width:28px;height:28px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="flex:1">Designers</span>
+<span class="soft" style="font-size:13px">21</span>
+</a>
+<a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500">
+<span style="width:28px;height:28px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="flex:1">Publishers and makers</span>
+<span class="soft" style="font-size:13px">26</span>
+</a>
+<a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500">
+<span style="width:28px;height:28px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="flex:1">Where to buy</span>
+<span class="soft" style="font-size:13px">13</span>
+</a>
+</div>
+<div style="display:flex;flex-direction:column;padding:12px 0;border-top:1px solid #D9D0BE">
+<p class="kicker" style="margin-bottom:4px">Meet people</p>
+<a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500">
+<span style="width:28px;height:28px;border-radius:3px;background:#22427A;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="flex:1">Events</span>
+<span class="soft" style="font-size:13px">18</span>
+</a>
+<a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500">
+<span style="width:28px;height:28px;border-radius:3px;background:#22427A;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="flex:1">Groups</span>
+<span class="soft" style="font-size:13px">17</span>
+</a>
+<a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500">
+<span style="width:28px;height:28px;border-radius:3px;background:#22427A;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="flex:1">Creators and media</span>
+<span class="soft" style="font-size:13px">20</span>
+</a>
+</div>
+<div style="display:flex;flex-direction:column;padding:12px 0;border-top:1px solid #D9D0BE">
+<p class="kicker" style="margin-bottom:4px">World</p>
+<a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500">
+<span style="width:28px;height:28px;border-radius:3px;background:#545E2A;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="flex:1">Publishers</span>
+<span class="soft" style="font-size:13px">28</span>
+</a>
+<a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500">
+<span style="width:28px;height:28px;border-radius:3px;background:#545E2A;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="flex:1">Designers</span>
+<span class="soft" style="font-size:13px">26</span>
+</a>
+</div>
+<a class="btn" href="#" style="justify-content:center;margin-top:12px">Suggest an entry</a>
+</div>
+</div>
+</body>
+</html>

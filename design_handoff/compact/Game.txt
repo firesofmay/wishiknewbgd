@@ -1,0 +1,233 @@
+
+
+<div style="display:flex;flex-direction:column">
+<header style="background:#FBF9F4;border-bottom:1px solid #D9D0BE">
+<div class="wrap" style="display:flex;align-items:center;gap:24px;min-height:76px;flex-wrap:wrap">
+<a href="Main.html" style="display:flex;gap:10px;align-items:center;text-decoration:none;color:#1D1A17;flex:none">[svg]<span style="display:flex;flex-direction:column;line-height:1.05">
+<span class="serif" style="font-size:22px">Wish I Knew</span>
+<span style="font-size:10px;font-weight:600;letter-spacing:.16em;color:#5A5249">BOARD GAME DESIGN</span>
+</span>
+</a>
+<nav aria-label="Main" style="display:flex;gap:2px;flex-wrap:wrap">
+<a class="navbtn" href="#" style="--dye:#D79F27">
+<span style="width:8px;height:8px;border-radius:1px;background:#D79F27;display:inline-block">
+</span>Start here</a>
+<a class="navbtn cur" href="#" style="--dye:#A3392B">
+<span style="width:8px;height:8px;border-radius:1px;background:#A3392B;display:inline-block">
+</span>India[svg]</a>
+<a class="navbtn" href="#" style="--dye:#22427A">
+<span style="width:8px;height:8px;border-radius:1px;background:#22427A;display:inline-block">
+</span>Meet people[svg]</a>
+<a class="navbtn" href="#" style="--dye:#545E2A">
+<span style="width:8px;height:8px;border-radius:1px;background:#545E2A;display:inline-block">
+</span>World[svg]</a>
+</nav>
+<div style="flex:1">
+</div>
+<button type="button" style="font:inherit;font-size:15px;color:#5A5249;background:#F3EEE3;border:1px solid #D9D0BE;border-radius:6px;padding:0 10px 0 12px;min-height:44px;width:200px;display:flex;align-items:center;gap:8px;cursor:pointer;text-align:left">[svg]<span style="flex:1">Search</span>
+<kbd style="font:inherit;font-size:12px;border:1px solid #D9D0BE;border-radius:3px;padding:0 6px;background:#FBF9F4">Ctrl K</kbd>
+</button>
+<a class="btn" href="#">Suggest an entry</a>
+</div>
+</header>
+<main class="wrap" style="padding-top:40px;display:flex;flex-direction:column;gap:40px">
+<nav aria-label="Breadcrumb" style="font-size:13px;display:flex;gap:6px;color:#5A5249">
+<a href="Main.html">Home</a>
+<span>/</span>
+<a href="Games.html">Indian games</a>
+<span>/</span>
+<span aria-current="page">Tycoon: India 1981</span>
+</nav>
+<div style="display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
+<div style="flex:1 1 380px;max-width:480px;aspect-ratio:1/1;border:1px solid #1D1A17;border-radius:6px;overflow:hidden">
+<div class="pat-haldi-dark" style="position:relative;display:flex;align-items:flex-end;padding:24px;height:100%">
+<span class="serif" style="font-size:40px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:10px 14px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Tycoon: India 1981</span>
+</div>
+</div>
+<div style="flex:1 1 440px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+<span style="width:28px;height:28px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>
+<span class="kicker">Indian game</span>
+<span class="status ok">[svg]Checked Nov 2026</span>
+</div>
+<h1 class="serif" style="font-size:52px;line-height:1.05">Tycoon: India 1981</h1>
+<p style="font-size:17px">by <a href="#">Sidhant Chand</a> · published by <a href="#">Zenwood Games</a>
+</p>
+<p style="font-size:19px;line-height:1.5;max-width:52ch">Heavy economic game. Industrial houses build factories across India after liberalisation.</p>
+<div style="display:flex;gap:6px;flex-wrap:wrap">
+<a class="chip" href="#">heavy</a>
+<a class="chip" href="#">crowdfunded</a>
+</div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px">
+<a class="btn" href="#">Compare prices in India [svg]</a>
+<a class="btn ghost" href="#">Publisher page [svg]</a>
+<a class="btn ghost" href="#">BoardGameGeek [svg]</a>
+</div>
+<dl class="card" style="margin:8px 0 0;padding:6px 20px 8px">
+<div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px">
+<dt class="soft">Year</dt>
+<dd style="margin:0;text-align:right;font-weight:500">2025</dd>
+</div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px">
+<dt class="soft">Publisher</dt>
+<dd style="margin:0;text-align:right;font-weight:500">
+<a href="#">Zenwood Games</a>, Mumbai</dd>
+</div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px">
+<dt class="soft">Style</dt>
+<dd style="margin:0;text-align:right;font-weight:500">Heavy economic game</dd>
+</div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px">
+<dt class="soft">Release</dt>
+<dd style="margin:0;text-align:right;font-weight:500">Crowdfunded</dd>
+</div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px">
+<dt class="soft">Players</dt>
+<dd style="margin:0;text-align:right;font-weight:500">[from BGG]</dd>
+</div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px">
+<dt class="soft">Play time</dt>
+<dd style="margin:0;text-align:right;font-weight:500">[from BGG]</dd>
+</div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px">
+<dt class="soft">Weight</dt>
+<dd style="margin:0;text-align:right;font-weight:500">[from BGG]</dd>
+</div>
+</dl>
+<div style="display:flex;gap:16px;flex-wrap:wrap;font-size:14px">
+<a class="lnk" href="#">[svg]Share</a>
+<a class="lnk" href="#">Suggest an edit</a>
+<span class="soft">Sources: publisher page, BGG</span>
+</div>
+</div>
+</div>
+<section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:24px">
+<div class="card" style="padding:24px;display:flex;gap:16px;align-items:flex-start">
+<span style="width:56px;height:56px;border-radius:4px;background:#A3392B;color:#F3EEE3;font-weight:700;font-size:18px;display:grid;place-items:center;flex:none">SC</span>
+<div style="display:flex;flex-direction:column;gap:6px">
+<p class="kicker">Designer</p>
+<h2 style="font-size:20px;font-weight:600">
+<a href="#" style="color:#1D1A17">Sidhant Chand</a>
+</h2>
+<p class="soft" style="font-size:14px">Mumbai · Designer, founder of Zenwood Games · 7 games on the map</p>
+<a class="lnk" href="#">See profile [svg]</a>
+</div>
+</div>
+<div class="card" style="padding:24px;display:flex;gap:16px;align-items:flex-start">
+<span style="width:56px;height:56px;border-radius:4px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>
+<div style="display:flex;flex-direction:column;gap:6px">
+<p class="kicker">Publisher</p>
+<h2 style="font-size:20px;font-weight:600">
+<a href="#" style="color:#1D1A17">Zenwood Games</a>
+</h2>
+<p class="soft" style="font-size:14px">Mumbai · Sidhant Chand's studio · Accepting pitches: [status]</p>
+<a class="lnk" href="#">See publisher [svg]</a>
+</div>
+</div>
+</section>
+<section style="display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap">
+<h2 class="serif" style="font-size:28px">More by Sidhant Chand</h2>
+<a class="lnk" href="#">All 7 games [svg]</a>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(170px,100%),1fr));gap:16px">
+<a href="#" class="card" style="overflow:hidden;text-decoration:none;color:#1D1A17;display:flex;flex-direction:column">
+<span style="aspect-ratio:1/1;display:block">
+<div class="pat-harda-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Chai Garam</span>
+</div>
+</span>
+<span style="padding:10px 12px;display:flex;flex-direction:column;gap:2px">
+<b style="font-size:14px">Chai Garam</b>
+<span class="soft" style="font-size:12px">2021 · Mozaic Games</span>
+</span>
+</a>
+<a href="#" class="card" style="overflow:hidden;text-decoration:none;color:#1D1A17;display:flex;flex-direction:column">
+<span style="aspect-ratio:1/1;display:block">
+<div class="pat-indigo-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Lakshadweep</span>
+</div>
+</span>
+<span style="padding:10px 12px;display:flex;flex-direction:column;gap:2px">
+<b style="font-size:14px">Lakshadweep</b>
+<span class="soft" style="font-size:12px">2023 · Luma World</span>
+</span>
+</a>
+<a href="#" class="card" style="overflow:hidden;text-decoration:none;color:#1D1A17;display:flex;flex-direction:column">
+<span style="aspect-ratio:1/1;display:block">
+<div class="pat-madder-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Boitas</span>
+</div>
+</span>
+<span style="padding:10px 12px;display:flex;flex-direction:column;gap:2px">
+<b style="font-size:14px">Boitas</b>
+<span class="soft" style="font-size:12px">2024 · Kheo Games</span>
+</span>
+</a>
+<a href="#" class="card" style="overflow:hidden;text-decoration:none;color:#1D1A17;display:flex;flex-direction:column">
+<span style="aspect-ratio:1/1;display:block">
+<div class="pat-haldi-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Kursi</span>
+</div>
+</span>
+<span style="padding:10px 12px;display:flex;flex-direction:column;gap:2px">
+<b style="font-size:14px">Kursi</b>
+<span class="soft" style="font-size:12px">2024 · Zenwood Games</span>
+</span>
+</a>
+<a href="#" class="card" style="overflow:hidden;text-decoration:none;color:#1D1A17;display:flex;flex-direction:column">
+<span style="aspect-ratio:1/1;display:block">
+<div class="pat-indigo-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Parikrama</span>
+</div>
+</span>
+<span style="padding:10px 12px;display:flex;flex-direction:column;gap:2px">
+<b style="font-size:14px">Parikrama</b>
+<span class="soft" style="font-size:12px">2022 · Zenwood Games</span>
+</span>
+</a>
+<a href="#" class="card" style="overflow:hidden;text-decoration:none;color:#1D1A17;display:flex;flex-direction:column">
+<span style="aspect-ratio:1/1;display:block">
+<div class="pat-madder-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">GridL</span>
+</div>
+</span>
+<span style="padding:10px 12px;display:flex;flex-direction:column;gap:2px">
+<b style="font-size:14px">GridL</b>
+<span class="soft" style="font-size:12px">2022 · Zenwood Games</span>
+</span>
+</a>
+</div>
+</section>
+</main>
+<footer style="margin-top:96px">
+<div class="pat-madder-sm" style="height:30px;border-top:1px solid #D9D0BE">
+</div>
+<div style="background:#1D1A17;color:#D8D0C2">
+<div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:32px;padding-top:44px;padding-bottom:44px;font-size:15px">
+<div style="display:flex;flex-direction:column;gap:10px;grid-column:span 2">
+<span style="display:flex;gap:10px;align-items:center">[svg]<span class="serif" style="font-size:22px;color:#F3EEE3">Wish I Knew</span>
+</span>
+<p>A starting map of the board game design world, written from India. Public information only. Every entry shows when it was last checked.</p>
+<p>Missing someone, or something out of date? <a href="#" style="color:#D79F27">Suggest an entry</a> or press Edit on any page.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<p style="color:#F3EEE3;font-weight:600">The site</p>
+<a href="#" style="color:#D8D0C2">About and how entries are chosen</a>
+<a href="#" style="color:#D8D0C2">What changed</a>
+<a href="#" style="color:#D8D0C2">Open data (JSON, CSV)</a>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<p style="color:#F3EEE3;font-weight:600">Follow</p>
+<a href="https://www.instagram.com/wishiknewbgd/" style="color:#D8D0C2">Instagram</a>
+<a href="https://x.com/wishiknewbgd" style="color:#D8D0C2">X</a>
+<a href="https://www.youtube.com/@wishiknewbgd" style="color:#D8D0C2">YouTube</a>
+<p style="margin-top:6px">Made by Mayank Jain, <a href="https://www.instagram.com/firesofmay/" style="color:#D79F27">@firesofmay</a>
+</p>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

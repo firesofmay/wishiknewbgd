@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Game page: Tycoon: India 1981</title>
+
+</head>
+<body>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Young+Serif&amp;family=Mukta:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3EEE3;color:#1D1A17;font-family:Mukta,"Segoe UI",system-ui,sans-serif;font-size:17px;line-height:1.6}
+a{color:#22427A}a:hover{color:#1B3563}
+*{box-sizing:border-box}
+.serif{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:-.005em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;width:100%}
+.soft{color:#5A5249}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#5A5249;margin:0}
+.card{background:#FBF9F4;border:1px solid #D9D0BE;border-radius:6px}
+.chip{font:inherit;font-size:14px;font-weight:500;padding:5px 12px;border:1px solid #D9D0BE;border-radius:4px;background:#FBF9F4;color:#1D1A17;display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer;min-height:40px}
+.chip.on{background:#1D1A17;border-color:#1D1A17;color:#F3EEE3}
+.pill{font-size:13px;line-height:1.5;color:#5A5249;background:transparent;border:1px solid #D9D0BE;border-radius:3px;padding:0 7px}
+.btn{font:inherit;font-weight:600;font-size:16px;display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:6px;border:1px solid #1D1A17;background:#1D1A17;color:#F3EEE3;text-decoration:none;cursor:pointer;min-height:44px}
+.btn:hover{color:#F3EEE3;background:#3A342E}
+.btn.ghost{background:transparent;color:#1D1A17;border:1px solid #1D1A17}
+.btn.ghost:hover{color:#1D1A17;background:#FBF9F4}
+.lnk{font-weight:600;font-size:15px;text-decoration:none;display:inline-flex;align-items:center;gap:5px}
+.status{font-size:13px;font-weight:600;border-radius:3px;padding:1px 8px;display:inline-flex;align-items:center;gap:4px}
+.ok{background:#E3E5CF;color:#3E4620}.exp{background:#F6E6BF;color:#5C4106}
+h1,h2,h3,p{margin:0}
+.navbtn{font:inherit;font-size:16px;font-weight:500;color:#1D1A17;background:none;border:0;padding:8px 12px;border-radius:4px;display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer;min-height:44px}
+.navbtn:hover{background:#F3EEE3;color:#1D1A17}
+.navbtn.cur{box-shadow:inset 0 -3px 0 var(--dye)}
+.pat-madder{background:url(../assets/pattern-madder.svg) 0 0/120px}
+.pat-madder-sm{background:url(../assets/pattern-madder.svg) 0 0/60px}
+.pat-madder-dark{background:url(../assets/pattern-madder-dark.svg) 0 0/120px}
+.pat-indigo-dark{background:url(../assets/pattern-indigo.svg) 0 0/120px}
+.pat-haldi{background:url(../assets/pattern-haldi.svg) 0 0/120px}
+.pat-haldi-dark{background:url(../assets/pattern-haldi-dark.svg) 0 0/120px}
+.pat-harda-dark{background:url(../assets/pattern-harda-dark.svg) 0 0/120px}
+
+</style>
+
+<div style="display:flex;flex-direction:column">
+<header style="background:#FBF9F4;border-bottom:1px solid #D9D0BE">
+<div class="wrap" style="display:flex;align-items:center;gap:24px;min-height:76px;flex-wrap:wrap">
+<a href="Main.html" style="display:flex;gap:10px;align-items:center;text-decoration:none;color:#1D1A17;flex:none"><svg width="36" height="36" viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="0" width="14" height="15" rx="1.6" fill="#D79F27"/><rect x="17" y="33" width="14" height="15" rx="1.6" fill="#22427A"/><rect x="0" y="17" width="15" height="14" rx="1.6" fill="#545E2A"/><rect x="33" y="17" width="15" height="14" rx="1.6" fill="#A3392B"/><rect x="17" y="17" width="14" height="14" rx="1.6" fill="#1D1A17"/></svg><span style="display:flex;flex-direction:column;line-height:1.05"><span class="serif" style="font-size:22px">Wish I Knew</span><span style="font-size:10px;font-weight:600;letter-spacing:.16em;color:#5A5249">BOARD GAME DESIGN</span></span></a>
+<nav aria-label="Main" style="display:flex;gap:2px;flex-wrap:wrap"><a class="navbtn" href="#" style="--dye:#D79F27"><span style="width:8px;height:8px;border-radius:1px;background:#D79F27;display:inline-block"></span>Start here</a><a class="navbtn cur" href="#" style="--dye:#A3392B"><span style="width:8px;height:8px;border-radius:1px;background:#A3392B;display:inline-block"></span>India<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 9.5l5.5 5.5 5.5-5.5"/></svg></a><a class="navbtn" href="#" style="--dye:#22427A"><span style="width:8px;height:8px;border-radius:1px;background:#22427A;display:inline-block"></span>Meet people<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 9.5l5.5 5.5 5.5-5.5"/></svg></a><a class="navbtn" href="#" style="--dye:#545E2A"><span style="width:8px;height:8px;border-radius:1px;background:#545E2A;display:inline-block"></span>World<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 9.5l5.5 5.5 5.5-5.5"/></svg></a></nav>
+<div style="flex:1"></div>
+<button type="button" style="font:inherit;font-size:15px;color:#5A5249;background:#F3EEE3;border:1px solid #D9D0BE;border-radius:6px;padding:0 10px 0 12px;min-height:44px;width:200px;display:flex;align-items:center;gap:8px;cursor:pointer;text-align:left"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20.5 20.5"/></svg><span style="flex:1">Search</span><kbd style="font:inherit;font-size:12px;border:1px solid #D9D0BE;border-radius:3px;padding:0 6px;background:#FBF9F4">Ctrl K</kbd></button>
+<a class="btn" href="#">Suggest an entry</a>
+</div></header>
+<main class="wrap" style="padding-top:40px;display:flex;flex-direction:column;gap:40px">
+<nav aria-label="Breadcrumb" style="font-size:13px;display:flex;gap:6px;color:#5A5249"><a href="Main.html">Home</a><span>/</span><a href="Games.html">Indian games</a><span>/</span><span aria-current="page">Tycoon: India 1981</span></nav>
+<div style="display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
+<div style="flex:1 1 380px;max-width:480px;aspect-ratio:1/1;border:1px solid #1D1A17;border-radius:6px;overflow:hidden"><div class="pat-haldi-dark" style="position:relative;display:flex;align-items:flex-end;padding:24px;height:100%">
+
+<span class="serif" style="font-size:40px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:10px 14px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Tycoon: India 1981</span></div></div>
+<div style="flex:1 1 440px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span style="width:28px;height:28px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F3EEE3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5h17v11a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1z"/><path d="M2.5 5.5a1 1 0 0 1 1-1h17a1 1 0 0 1 1 1v3h-19z"/><path d="M10 12.5h4"/></svg></span><span class="kicker">Indian game</span><span class="status ok"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Checked Nov 2026</span></div>
+<h1 class="serif" style="font-size:52px;line-height:1.05">Tycoon: India 1981</h1>
+<p style="font-size:17px">by <a href="#">Sidhant Chand</a> · published by <a href="#">Zenwood Games</a></p>
+<p style="font-size:19px;line-height:1.5;max-width:52ch">Heavy economic game. Industrial houses build factories across India after liberalisation.</p>
+<div style="display:flex;gap:6px;flex-wrap:wrap"><a class="chip" href="#">heavy</a><a class="chip" href="#">crowdfunded</a></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px"><a class="btn" href="#">Compare prices in India <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h10v10M18 6L6 18"/></svg></a><a class="btn ghost" href="#">Publisher page <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h10v10M18 6L6 18"/></svg></a><a class="btn ghost" href="#">BoardGameGeek <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h10v10M18 6L6 18"/></svg></a></div>
+<dl class="card" style="margin:8px 0 0;padding:6px 20px 8px"><div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px"><dt class="soft">Year</dt><dd style="margin:0;text-align:right;font-weight:500">2025</dd></div><div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px"><dt class="soft">Publisher</dt><dd style="margin:0;text-align:right;font-weight:500"><a href="#">Zenwood Games</a>, Mumbai</dd></div><div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px"><dt class="soft">Style</dt><dd style="margin:0;text-align:right;font-weight:500">Heavy economic game</dd></div><div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px"><dt class="soft">Release</dt><dd style="margin:0;text-align:right;font-weight:500">Crowdfunded</dd></div><div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px"><dt class="soft">Players</dt><dd style="margin:0;text-align:right;font-weight:500">[from BGG]</dd></div><div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px"><dt class="soft">Play time</dt><dd style="margin:0;text-align:right;font-weight:500">[from BGG]</dd></div><div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #D9D0BE;font-size:14px"><dt class="soft">Weight</dt><dd style="margin:0;text-align:right;font-weight:500">[from BGG]</dd></div></dl>
+<div style="display:flex;gap:16px;flex-wrap:wrap;font-size:14px"><a class="lnk" href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3.5M7.5 8L12 3.5 16.5 8"/><path d="M5 12.5v6a1.5 1.5 0 0 0 1.5 1.5h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</a><a class="lnk" href="#">Suggest an edit</a><span class="soft">Sources: publisher page, BGG</span></div>
+</div></div>
+
+<section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:24px">
+<div class="card" style="padding:24px;display:flex;gap:16px;align-items:flex-start">
+<span style="width:56px;height:56px;border-radius:4px;background:#A3392B;color:#F3EEE3;font-weight:700;font-size:18px;display:grid;place-items:center;flex:none">SC</span>
+<div style="display:flex;flex-direction:column;gap:6px"><p class="kicker">Designer</p><h2 style="font-size:20px;font-weight:600"><a href="#" style="color:#1D1A17">Sidhant Chand</a></h2><p class="soft" style="font-size:14px">Mumbai · Designer, founder of Zenwood Games · 7 games on the map</p><a class="lnk" href="#">See profile <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a></div></div>
+<div class="card" style="padding:24px;display:flex;gap:16px;align-items:flex-start">
+<span style="width:56px;height:56px;border-radius:4px;background:#A3392B;display:grid;place-items:center;flex:none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="15" width="17" height="5" rx="1"/><rect x="5.5" y="10" width="13" height="5" rx="1"/><rect x="7.5" y="5" width="9" height="5" rx="1"/></svg></span>
+<div style="display:flex;flex-direction:column;gap:6px"><p class="kicker">Publisher</p><h2 style="font-size:20px;font-weight:600"><a href="#" style="color:#1D1A17">Zenwood Games</a></h2><p class="soft" style="font-size:14px">Mumbai · Sidhant Chand's studio · Accepting pitches: [status]</p><a class="lnk" href="#">See publisher <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a></div></div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap"><h2 class="serif" style="font-size:28px">More by Sidhant Chand</h2><a class="lnk" href="#">All 7 games <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(170px,100%),1fr));gap:16px"><a href="#" class="card" style="overflow:hidden;text-decoration:none;color:#1D1A17;display:flex;flex-direction:column">
+<span style="aspect-ratio:1/1;display:block"><div class="pat-harda-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Chai Garam</span></div></span>
+<span style="padding:10px 12px;display:flex;flex-direction:column;gap:2px"><b style="font-size:14px">Chai Garam</b><span class="soft" style="font-size:12px">2021 · Mozaic Games</span></span></a><a href="#" class="card" style="overflow:hidden;text-decoration:none;color:#1D1A17;display:flex;flex-direction:column">
+<span style="aspect-ratio:1/1;display:block"><div class="pat-indigo-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Lakshadweep</span></div></span>
+<span style="padding:10px 12px;display:flex;flex-direction:column;gap:2px"><b style="font-size:14px">Lakshadweep</b><span class="soft" style="font-size:12px">2023 · Luma World</span></span></a><a href="#" class="card" style="overflow:hidden;text-decoration:none;color:#1D1A17;display:flex;flex-direction:column">
+<span style="aspect-ratio:1/1;display:block"><div class="pat-madder-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Boitas</span></div></span>
+<span style="padding:10px 12px;display:flex;flex-direction:column;gap:2px"><b style="font-size:14px">Boitas</b><span class="soft" style="font-size:12px">2024 · Kheo Games</span></span></a><a href="#" class="card" style="overflow:hidden;text-decoration:none;color:#1D1A17;display:flex;flex-direction:column">
+<span style="aspect-ratio:1/1;display:block"><div class="pat-haldi-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Kursi</span></div></span>
+<span style="padding:10px 12px;display:flex;flex-direction:column;gap:2px"><b style="font-size:14px">Kursi</b><span class="soft" style="font-size:12px">2024 · Zenwood Games</span></span></a><a href="#" class="card" style="overflow:hidden;text-decoration:none;color:#1D1A17;display:flex;flex-direction:column">
+<span style="aspect-ratio:1/1;display:block"><div class="pat-indigo-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Parikrama</span></div></span>
+<span style="padding:10px 12px;display:flex;flex-direction:column;gap:2px"><b style="font-size:14px">Parikrama</b><span class="soft" style="font-size:12px">2022 · Zenwood Games</span></span></a><a href="#" class="card" style="overflow:hidden;text-decoration:none;color:#1D1A17;display:flex;flex-direction:column">
+<span style="aspect-ratio:1/1;display:block"><div class="pat-madder-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">GridL</span></div></span>
+<span style="padding:10px 12px;display:flex;flex-direction:column;gap:2px"><b style="font-size:14px">GridL</b><span class="soft" style="font-size:12px">2022 · Zenwood Games</span></span></a></div>
+</section>
+</main>
+<footer style="margin-top:96px">
+<div class="pat-madder-sm" style="height:30px;border-top:1px solid #D9D0BE"></div>
+<div style="background:#1D1A17;color:#D8D0C2">
+<div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:32px;padding-top:44px;padding-bottom:44px;font-size:15px">
+<div style="display:flex;flex-direction:column;gap:10px;grid-column:span 2">
+<span style="display:flex;gap:10px;align-items:center"><svg width="32" height="32" viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="0" width="14" height="15" rx="1.6" fill="#D79F27"/><rect x="17" y="33" width="14" height="15" rx="1.6" fill="#22427A"/><rect x="0" y="17" width="15" height="14" rx="1.6" fill="#545E2A"/><rect x="33" y="17" width="15" height="14" rx="1.6" fill="#A3392B"/><rect x="17" y="17" width="14" height="14" rx="1.6" fill="#F3EEE3"/></svg><span class="serif" style="font-size:22px;color:#F3EEE3">Wish I Knew</span></span>
+<p>A starting map of the board game design world, written from India. Public information only. Every entry shows when it was last checked.</p><p>Missing someone, or something out of date? <a href="#" style="color:#D79F27">Suggest an entry</a> or press Edit on any page.</p></div>
+<div style="display:flex;flex-direction:column;gap:6px"><p style="color:#F3EEE3;font-weight:600">The site</p><a href="#" style="color:#D8D0C2">About and how entries are chosen</a><a href="#" style="color:#D8D0C2">What changed</a><a href="#" style="color:#D8D0C2">Open data (JSON, CSV)</a></div>
+<div style="display:flex;flex-direction:column;gap:6px"><p style="color:#F3EEE3;font-weight:600">Follow</p><a href="https://www.instagram.com/wishiknewbgd/" style="color:#D8D0C2">Instagram</a><a href="https://x.com/wishiknewbgd" style="color:#D8D0C2">X</a><a href="https://www.youtube.com/@wishiknewbgd" style="color:#D8D0C2">YouTube</a><p style="margin-top:6px">Made by Mayank Jain, <a href="https://www.instagram.com/firesofmay/" style="color:#D79F27">@firesofmay</a></p></div>
+</div></div></footer>
+</div>
+
+
+</body>
+</html>

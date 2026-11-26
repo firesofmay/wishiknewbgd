@@ -1,0 +1,376 @@
+
+
+<div style="display:flex;flex-direction:column">
+<a href="#main" style="position:absolute;left:-9999px">Skip to content</a>
+<header style="background:#FBF9F4;border-bottom:1px solid #D9D0BE">
+<div class="wrap" style="display:flex;align-items:center;gap:24px;min-height:76px;flex-wrap:wrap">
+<a href="Main.html" style="display:flex;gap:10px;align-items:center;text-decoration:none;color:#1D1A17;flex:none">[svg]<span style="display:flex;flex-direction:column;line-height:1.05">
+<span class="serif" style="font-size:22px">Wish I Knew</span>
+<span style="font-size:10px;font-weight:600;letter-spacing:.16em;color:#5A5249">BOARD GAME DESIGN</span>
+</span>
+</a>
+<nav aria-label="Main" style="display:flex;gap:2px;flex-wrap:wrap">
+<a class="navbtn" href="#" style="--dye:#D79F27">
+<span style="width:8px;height:8px;border-radius:1px;background:#D79F27;display:inline-block">
+</span>Start here</a>
+<a class="navbtn" href="#" style="--dye:#A3392B">
+<span style="width:8px;height:8px;border-radius:1px;background:#A3392B;display:inline-block">
+</span>India[svg]</a>
+<a class="navbtn" href="#" style="--dye:#22427A">
+<span style="width:8px;height:8px;border-radius:1px;background:#22427A;display:inline-block">
+</span>Meet people[svg]</a>
+<a class="navbtn" href="#" style="--dye:#545E2A">
+<span style="width:8px;height:8px;border-radius:1px;background:#545E2A;display:inline-block">
+</span>World[svg]</a>
+</nav>
+<div style="flex:1">
+</div>
+<button type="button" style="font:inherit;font-size:15px;color:#5A5249;background:#F3EEE3;border:1px solid #D9D0BE;border-radius:6px;padding:0 10px 0 12px;min-height:44px;width:200px;display:flex;align-items:center;gap:8px;cursor:pointer;text-align:left">[svg]<span style="flex:1">Search</span>
+<kbd style="font:inherit;font-size:12px;border:1px solid #D9D0BE;border-radius:3px;padding:0 6px;background:#FBF9F4">Ctrl K</kbd>
+</button>
+<a class="btn" href="#">Suggest an entry</a>
+</div>
+</header>
+<main id="main">
+<section class="wrap" style="display:flex;flex-wrap:wrap;gap:64px;align-items:center;padding-top:72px;padding-bottom:72px">
+<div style="flex:1 1 460px;display:flex;flex-direction:column;gap:20px;max-width:580px">
+<p class="kicker">A map of board game design, starting from India</p>
+<h1 class="serif" style="font-size:clamp(36px,4.4vw,54px);line-height:1.12;text-wrap:balance">Everything I wish I knew when I started designing board games.</h1>
+<p class="soft" style="font-size:20px;line-height:1.5;max-width:50ch">Who makes games in India, where to playtest, who publishes, where to buy, and the people worth learning from. Public information only, checked by hand.</p>
+<form style="display:flex;gap:8px;margin-top:6px;flex-wrap:wrap">
+<label for="q" style="position:absolute;left:-9999px">Search the map</label>
+<div style="flex:1 1 280px;display:flex;align-items:center;gap:10px;background:#FBF9F4;border:1px solid #1D1A17;border-radius:6px;padding:0 14px;min-height:52px">[svg]<input id="q" type="search" placeholder="Try SHASN, Pune, playtest, printer" style="font:inherit;font-size:17px;border:0;outline:0;flex:1;background:transparent;min-width:0;color:#1D1A17">
+</div>
+<button class="btn" type="submit" style="min-height:52px;padding:0 22px">Search</button>
+</form>
+<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+<span class="soft" style="font-size:14px">Popular:</span>
+<a class="chip" href="#">Playtest in Pune</a>
+<a class="chip" href="#">Publishers taking pitches</a>
+<a class="chip" href="#">Buy Indian games</a>
+</div>
+</div>
+<div style="flex:1 1 440px;max-width:540px;display:flex;flex-direction:column;gap:12px">
+<div role="navigation" aria-label="Sections" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px">
+<div>
+</div>
+<div style="background:#D79F27;color:#1D1A17;padding:14px 16px;border-radius:4px;display:flex;flex-direction:column;gap:6px;min-height:176px">
+<span style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase">Start here</span>
+<a href="#" style="display:flex;justify-content:space-between;gap:8px;color:#1D1A17;text-decoration:none;font-size:15px;line-height:1.35;padding:3px 0;border-bottom:1px dotted #1D1A1755">
+<span>The designer path</span>
+<span style="opacity:.85">
+</span>
+</a>
+<a href="#" style="display:flex;justify-content:space-between;gap:8px;color:#1D1A17;text-decoration:none;font-size:15px;line-height:1.35;padding:3px 0;border-bottom:1px dotted #1D1A1755">
+<span>Glossary</span>
+<span style="opacity:.85">
+</span>
+</a>
+<a href="#" style="display:flex;justify-content:space-between;gap:8px;color:#1D1A17;text-decoration:none;font-size:15px;line-height:1.35;padding:3px 0;border-bottom:1px dotted #1D1A1755">
+<span>FAQ</span>
+<span style="opacity:.85">
+</span>
+</a>
+</div>
+<div>
+</div>
+<div style="background:#545E2A;color:#F3EEE3;padding:14px 16px;border-radius:4px;display:flex;flex-direction:column;gap:6px;min-height:176px">
+<span style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase">World</span>
+<a href="#" style="display:flex;justify-content:space-between;gap:8px;color:#F3EEE3;text-decoration:none;font-size:15px;line-height:1.35;padding:3px 0;border-bottom:1px dotted #F3EEE355">
+<span>Publishers</span>
+<span style="opacity:.85">28</span>
+</a>
+<a href="#" style="display:flex;justify-content:space-between;gap:8px;color:#F3EEE3;text-decoration:none;font-size:15px;line-height:1.35;padding:3px 0;border-bottom:1px dotted #F3EEE355">
+<span>Designers</span>
+<span style="opacity:.85">26</span>
+</a>
+</div>
+<div style="background:#1D1A17;color:#F3EEE3;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:176px;text-align:center">
+<span class="serif" style="font-size:44px;line-height:1">211</span>
+<span style="font-size:13px;letter-spacing:.08em;text-transform:uppercase">entries</span>
+</div>
+<div style="background:#A3392B;color:#F3EEE3;padding:14px 16px;border-radius:4px;display:flex;flex-direction:column;gap:6px;min-height:176px">
+<span style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase">India</span>
+<a href="#" style="display:flex;justify-content:space-between;gap:8px;color:#F3EEE3;text-decoration:none;font-size:15px;line-height:1.35;padding:3px 0;border-bottom:1px dotted #F3EEE355">
+<span>Games</span>
+<span style="opacity:.85">42</span>
+</a>
+<a href="#" style="display:flex;justify-content:space-between;gap:8px;color:#F3EEE3;text-decoration:none;font-size:15px;line-height:1.35;padding:3px 0;border-bottom:1px dotted #F3EEE355">
+<span>Designers</span>
+<span style="opacity:.85">21</span>
+</a>
+<a href="#" style="display:flex;justify-content:space-between;gap:8px;color:#F3EEE3;text-decoration:none;font-size:15px;line-height:1.35;padding:3px 0;border-bottom:1px dotted #F3EEE355">
+<span>Publishers, makers</span>
+<span style="opacity:.85">26</span>
+</a>
+<a href="#" style="display:flex;justify-content:space-between;gap:8px;color:#F3EEE3;text-decoration:none;font-size:15px;line-height:1.35;padding:3px 0;border-bottom:1px dotted #F3EEE355">
+<span>Where to buy</span>
+<span style="opacity:.85">13</span>
+</a>
+</div>
+<div>
+</div>
+<div style="background:#22427A;color:#F3EEE3;padding:14px 16px;border-radius:4px;display:flex;flex-direction:column;gap:6px;min-height:176px">
+<span style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase">Meet people</span>
+<a href="#" style="display:flex;justify-content:space-between;gap:8px;color:#F3EEE3;text-decoration:none;font-size:15px;line-height:1.35;padding:3px 0;border-bottom:1px dotted #F3EEE355">
+<span>Events</span>
+<span style="opacity:.85">18</span>
+</a>
+<a href="#" style="display:flex;justify-content:space-between;gap:8px;color:#F3EEE3;text-decoration:none;font-size:15px;line-height:1.35;padding:3px 0;border-bottom:1px dotted #F3EEE355">
+<span>Groups</span>
+<span style="opacity:.85">17</span>
+</a>
+<a href="#" style="display:flex;justify-content:space-between;gap:8px;color:#F3EEE3;text-decoration:none;font-size:15px;line-height:1.35;padding:3px 0;border-bottom:1px dotted #F3EEE355">
+<span>Creators</span>
+<span style="opacity:.85">20</span>
+</a>
+</div>
+<div>
+</div>
+</div>
+<p class="soft" style="font-size:14px;text-align:center">The site laid out like a chaupar board: four arms, four kinds of help.</p>
+</div>
+</section>
+<section class="wrap" style="padding-top:24px;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p class="kicker">Start here</p>
+<h2 class="serif" style="font-size:34px;line-height:1.15">From idea to published game in five moves</h2>
+</div>
+<a class="lnk" href="#">Read the full guide [svg]</a>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:14px">
+<div class="card" style="padding:20px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:center;gap:10px">
+<span class="serif" style="width:34px;height:34px;border-radius:4px;background:#D79F27;color:#1D1A17;display:grid;place-items:center;font-size:18px">1</span>
+<h3 style="font-size:18px;font-weight:600;line-height:1.25">Play and study</h3>
+</div>
+<p class="soft" style="font-size:15px;line-height:1.45">Learn why games work before you make one.</p>
+<div style="display:flex;flex-direction:column;gap:2px">
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]Ludology</a>
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]Board Game Design Lab</a>
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]Watch It Played</a>
+</div>
+<a href="#" style="margin-top:auto;padding-top:10px;border-top:1px solid #D9D0BE;font-size:14px;color:#5A5249;text-decoration:none;display:flex;align-items:center;gap:8px">
+<span style="width:20px;height:20px;border-radius:3px;background:#22427A;display:grid;place-items:center;flex:none">[svg]</span>20 creators</a>
+</div>
+<div class="card" style="padding:20px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:center;gap:10px">
+<span class="serif" style="width:34px;height:34px;border-radius:4px;background:#D79F27;color:#1D1A17;display:grid;place-items:center;font-size:18px">2</span>
+<h3 style="font-size:18px;font-weight:600;line-height:1.25">Make a prototype</h3>
+</div>
+<p class="soft" style="font-size:15px;line-height:1.45">Print cheap, change often, keep it ugly.</p>
+<div style="display:flex;flex-direction:column;gap:2px">
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]Printo</a>
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]Flio by DotFig</a>
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]Hextasy</a>
+</div>
+<a href="#" style="margin-top:auto;padding-top:10px;border-top:1px solid #D9D0BE;font-size:14px;color:#5A5249;text-decoration:none;display:flex;align-items:center;gap:8px">
+<span style="width:20px;height:20px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>6 makers</a>
+</div>
+<div class="card" style="padding:20px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:center;gap:10px">
+<span class="serif" style="width:34px;height:34px;border-radius:4px;background:#D79F27;color:#1D1A17;display:grid;place-items:center;font-size:18px">3</span>
+<h3 style="font-size:18px;font-weight:600;line-height:1.25">Playtest with strangers</h3>
+</div>
+<p class="soft" style="font-size:15px;line-height:1.45">Friends are kind. Strangers are useful.</p>
+<div style="display:flex;flex-direction:column;gap:2px">
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]The PlayLab, Pune</a>
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]GAMX, Bengaluru</a>
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]Break My Game</a>
+</div>
+<a href="#" style="margin-top:auto;padding-top:10px;border-top:1px solid #D9D0BE;font-size:14px;color:#5A5249;text-decoration:none;display:flex;align-items:center;gap:8px">
+<span style="width:20px;height:20px;border-radius:3px;background:#22427A;display:grid;place-items:center;flex:none">[svg]</span>17 groups</a>
+</div>
+<div class="card" style="padding:20px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:center;gap:10px">
+<span class="serif" style="width:34px;height:34px;border-radius:4px;background:#D79F27;color:#1D1A17;display:grid;place-items:center;font-size:18px">4</span>
+<h3 style="font-size:18px;font-weight:600;line-height:1.25">Pitch a publisher</h3>
+</div>
+<p class="soft" style="font-size:15px;line-height:1.45">Find who licenses games like yours.</p>
+<div style="display:flex;flex-direction:column;gap:2px">
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]Mozaic Games</a>
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]Chakravyooh Games</a>
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]World publishers</a>
+</div>
+<a href="#" style="margin-top:auto;padding-top:10px;border-top:1px solid #D9D0BE;font-size:14px;color:#5A5249;text-decoration:none;display:flex;align-items:center;gap:8px">
+<span style="width:20px;height:20px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>54 publishers</a>
+</div>
+<div class="card" style="padding:20px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:center;gap:10px">
+<span class="serif" style="width:34px;height:34px;border-radius:4px;background:#D79F27;color:#1D1A17;display:grid;place-items:center;font-size:18px">5</span>
+<h3 style="font-size:18px;font-weight:600;line-height:1.25">Publish or crowdfund</h3>
+</div>
+<p class="soft" style="font-size:15px;line-height:1.45">See how Indian designers took games to market.</p>
+<div style="display:flex;flex-direction:column;gap:2px">
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]SHASN</a>
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]Tycoon: India 1981</a>
+<a href="#" style="font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px">[svg]IBGDC agreement template</a>
+</div>
+<a href="#" style="margin-top:auto;padding-top:10px;border-top:1px solid #D9D0BE;font-size:14px;color:#5A5249;text-decoration:none;display:flex;align-items:center;gap:8px">
+<span style="width:20px;height:20px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>42 games</a>
+</div>
+</div>
+</section>
+<section class="wrap" style="padding-top:80px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(460px,100%),1fr));gap:24px">
+<div class="card" style="padding:28px;display:flex;flex-direction:column;gap:6px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+<h2 class="serif" style="font-size:28px">Coming up</h2>
+<a class="btn ghost" href="#" style="min-height:40px;padding:6px 14px;font-size:15px">[svg]Add to my calendar</a>
+</div>
+<p class="soft" style="font-size:15px;margin-bottom:8px">Sorted by date. Past events drop off on their own.</p>
+<a href="#" style="display:flex;gap:16px;align-items:center;padding:14px 0;border-top:1px solid #D9D0BE;text-decoration:none;color:#1D1A17">
+<span style="width:62px;flex:none;border:1px solid #1D1A17;border-radius:4px;overflow:hidden;text-align:center;background:#FBF9F4">
+<span style="display:block;background:#22427A;color:#F3EEE3;font-size:11px;font-weight:700;letter-spacing:.12em;line-height:1.9">DEC</span>
+<span class="serif" style="display:block;font-size:19px;line-height:1.7">5–6</span>
+</span>
+<span style="flex:1;display:flex;flex-direction:column">
+<b style="font-size:17px;font-weight:600">TTOX Winter edition</b>
+<span class="soft" style="font-size:15px;display:flex;align-items:center;gap:4px">[svg]Yutori Spaces, Bengaluru</span>
+</span>
+<span style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
+<span class="pill">Convention</span>
+<span class="status ok">[svg]Dates announced</span>
+</span>
+</a>
+<a href="#" style="display:flex;gap:16px;align-items:center;padding:14px 0;border-top:1px solid #D9D0BE;text-decoration:none;color:#1D1A17">
+<span style="width:62px;flex:none;border:1px solid #1D1A17;border-radius:4px;overflow:hidden;text-align:center;background:#FBF9F4">
+<span style="display:block;background:#22427A;color:#F3EEE3;font-size:11px;font-weight:700;letter-spacing:.12em;line-height:1.9">JAN</span>
+<span class="serif" style="display:block;font-size:19px;line-height:1.7">9–10</span>
+</span>
+<span style="flex:1;display:flex;flex-direction:column">
+<b style="font-size:17px;font-weight:600">Unboxed Game Fest</b>
+<span class="soft" style="font-size:15px;display:flex;align-items:center;gap:4px">[svg]Shreyas Foundation, Ahmedabad</span>
+</span>
+<span style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
+<span class="pill">Festival</span>
+<span class="status ok">[svg]Dates announced</span>
+</span>
+</a>
+<a href="#" style="display:flex;gap:16px;align-items:center;padding:14px 0;border-top:1px solid #D9D0BE;text-decoration:none;color:#1D1A17">
+<span style="width:62px;flex:none;border:1px solid #1D1A17;border-radius:4px;overflow:hidden;text-align:center;background:#FBF9F4">
+<span style="display:block;background:#22427A;color:#F3EEE3;font-size:11px;font-weight:700;letter-spacing:.12em;line-height:1.9">FEB</span>
+<span class="serif" style="display:block;font-size:19px;line-height:1.7">6–7</span>
+</span>
+<span style="flex:1;display:flex;flex-direction:column">
+<b style="font-size:17px;font-weight:600">WITS (War of Wits)</b>
+<span class="soft" style="font-size:15px;display:flex;align-items:center;gap:4px">[svg]Bengaluru</span>
+</span>
+<span style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
+<span class="pill">Tournament</span>
+<span class="status ok">[svg]Dates announced</span>
+</span>
+</a>
+<a class="lnk" href="#" style="margin-top:12px">All 18 events [svg]</a>
+</div>
+<div class="card" style="padding:0;overflow:hidden;display:flex;flex-wrap:wrap">
+<div style="flex:1 1 220px;min-height:320px">
+<div class="pat-haldi-dark" style="position:relative;display:flex;align-items:flex-end;padding:14px;height:100%">
+<span class="serif" style="font-size:18px;line-height:1.12;background:#F3EEE3;color:#1D1A17;padding:6px 9px;border-radius:3px;box-shadow:2px 2px 0 #1D1A17">Tycoon: India 1981</span>
+</div>
+</div>
+<div style="flex:1 1 240px;padding:28px;display:flex;flex-direction:column;gap:12px">
+<p class="kicker">Indian game spotlight</p>
+<h2 class="serif" style="font-size:28px;line-height:1.15">Tycoon: India 1981</h2>
+<p style="font-size:15px">by <a href="#">Sidhant Chand</a> · <a href="#">Zenwood Games</a> · 2025</p>
+<p class="soft" style="font-size:16px;line-height:1.5">Heavy economic game. Industrial houses build factories across India after liberalisation.</p>
+<div style="display:flex;gap:6px;flex-wrap:wrap">
+<span class="pill">heavy</span>
+<span class="pill">crowdfunded</span>
+</div>
+<div style="display:flex;gap:16px;margin-top:auto;flex-wrap:wrap">
+<a class="lnk" href="Game.html">See the game [svg]</a>
+<a class="lnk" href="#">Compare prices [svg]</a>
+</div>
+</div>
+</div>
+</section>
+<section class="wrap" style="padding-top:80px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(460px,100%),1fr));gap:32px;align-items:start">
+<div style="display:flex;flex-direction:column;gap:6px">
+<p class="kicker">New on the map</p>
+<h2 class="serif" style="font-size:28px;margin-bottom:8px">Added in 2026</h2>
+<a href="#" style="display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #D9D0BE;text-decoration:none;color:#1D1A17">
+<span style="width:34px;height:34px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="display:flex;flex-direction:column;line-height:1.35">
+<b style="font-size:16px;font-weight:600">Kantara: Spirits of the Forest</b>
+<span class="soft" style="font-size:15px">Card game by Phalgun Polepalli. Mozaic Games with Hombale Films</span>
+</span>
+</a>
+<a href="#" style="display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #D9D0BE;text-decoration:none;color:#1D1A17">
+<span style="width:34px;height:34px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="display:flex;flex-direction:column;line-height:1.35">
+<b style="font-size:16px;font-weight:600">Pookalam: The King's Welcome</b>
+<span class="soft" style="font-size:15px">Build an Onam flower carpet. Non Zero Games, on preorder</span>
+</span>
+</a>
+<a href="#" style="display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #D9D0BE;text-decoration:none;color:#1D1A17">
+<span style="width:34px;height:34px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="display:flex;flex-direction:column;line-height:1.35">
+<b style="font-size:16px;font-weight:600">Furry Pawlitics</b>
+<span class="soft" style="font-size:15px">Light strategy card game in a vet clinic. Mozaic Games</span>
+</span>
+</a>
+<a href="#" style="display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #D9D0BE;text-decoration:none;color:#1D1A17">
+<span style="width:34px;height:34px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="display:flex;flex-direction:column;line-height:1.35">
+<b style="font-size:16px;font-weight:600">Frootokri</b>
+<span class="soft" style="font-size:15px">Set collection with fruit and rocks. Purnank Jain, Triceria Games</span>
+</span>
+</a>
+<a href="#" style="display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #D9D0BE;text-decoration:none;color:#1D1A17">
+<span style="width:34px;height:34px;border-radius:3px;background:#22427A;display:grid;place-items:center;flex:none">[svg]</span>
+<span style="display:flex;flex-direction:column;line-height:1.35">
+<b style="font-size:16px;font-weight:600">r/IndianBoardGamers</b>
+<span class="soft" style="font-size:15px">Reddit community for Indian board gamers, started January 2026</span>
+</span>
+</a>
+<a class="lnk" href="#" style="margin-top:12px">See everything that changed [svg]</a>
+</div>
+<div class="card" style="padding:0;overflow:hidden;display:flex;background:#22427A;border-color:#22427A">
+<div style="flex:1;padding:32px;display:flex;flex-direction:column;gap:14px;color:#F3EEE3">
+<p class="kicker" style="color:#C9D2E3">The newsletter</p>
+<h2 class="serif" style="font-size:30px;line-height:1.15;max-width:16ch">A short email when the map changes.</h2>
+<p style="color:#DCE2EE;font-size:16px;line-height:1.5;max-width:42ch">New games, event dates and publishers taking pitches. [How often, e.g. once a month]. No spam, unsubscribe any time.</p>
+<form style="display:flex;gap:8px;flex-wrap:wrap">
+<label for="em" style="position:absolute;left:-9999px">Email</label>
+<input id="em" type="email" placeholder="you@example.com" style="font:inherit;flex:1 1 200px;min-height:46px;padding:0 14px;border-radius:6px;border:1px solid #F3EEE3;background:#FBF9F4;color:#1D1A17">
+<button class="btn" type="submit" style="background:#D79F27;border-color:#D79F27;color:#1D1A17;min-height:46px">Join</button>
+</form>
+<a href="#" style="color:#D79F27;font-size:15px">Read the last issue</a>
+</div>
+<div class="pat-indigo-dark" style="width:96px;flex:none;border-left:1px solid #3A5890">
+</div>
+</div>
+</section>
+</main>
+<footer style="margin-top:96px">
+<div class="pat-madder-sm" style="height:30px;border-top:1px solid #D9D0BE">
+</div>
+<div style="background:#1D1A17;color:#D8D0C2">
+<div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:32px;padding-top:44px;padding-bottom:44px;font-size:15px">
+<div style="display:flex;flex-direction:column;gap:10px;grid-column:span 2">
+<span style="display:flex;gap:10px;align-items:center">[svg]<span class="serif" style="font-size:22px;color:#F3EEE3">Wish I Knew</span>
+</span>
+<p>A starting map of the board game design world, written from India. Public information only. Every entry shows when it was last checked.</p>
+<p>Missing someone, or something out of date? <a href="#" style="color:#D79F27">Suggest an entry</a> or press Edit on any page.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<p style="color:#F3EEE3;font-weight:600">The site</p>
+<a href="#" style="color:#D8D0C2">About and how entries are chosen</a>
+<a href="#" style="color:#D8D0C2">What changed</a>
+<a href="#" style="color:#D8D0C2">Open data (JSON, CSV)</a>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<p style="color:#F3EEE3;font-weight:600">Follow</p>
+<a href="https://www.instagram.com/wishiknewbgd/" style="color:#D8D0C2">Instagram</a>
+<a href="https://x.com/wishiknewbgd" style="color:#D8D0C2">X</a>
+<a href="https://www.youtube.com/@wishiknewbgd" style="color:#D8D0C2">YouTube</a>
+<p style="margin-top:6px">Made by Mayank Jain, <a href="https://www.instagram.com/firesofmay/" style="color:#D79F27">@firesofmay</a>
+</p>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

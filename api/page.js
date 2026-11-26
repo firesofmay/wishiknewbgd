@@ -1,0 +1,50 @@
+import { allApproved, q } from '../lib/db.js';
+import { renderPage, notFound } from '../lib/render.js';
+import { counts } from '../lib/model.js';
+import { cafeAliasRedirect } from '../lib/community.js';
+
+export default async function handler(req, res) {
+  const p = String(req.query.p || 'index').replace(/\.html$/, '');
+  const slug = req.query.slug ? String(req.query.slug) : '';
+  const t0 = Date.now();
+  try {
+    const data = await allApproved();
+    const tDb = Date.now();
+    const extra = { slug };
+    if (p === 'edit') {
+      const id = Number(req.query.id);
+      if (Number.isInteger(id) && id > 0) {
+        const { rows } = await q(`select id, section, slug, fields from entries where id = $1 and status = 'approved'`, [id]);
+        extra.entry = rows[0] || null;
+      }
+      extra.claim = req.query.claim === '1';
+    }
+    if (p === 'changes') {
+      const { rows } = await q(`select s.kind, s.section, s.reviewed_at, e.slug, coalesce(e.fields->>'name', s.proposed->>'name') as name
+        from submissions s left join entries e on e.id = s.entry_id where s.status = 'approved' and s.reviewed_at is not null order by s.reviewed_at desc limit 60`);
+      extra.changes = rows;
+    }
+    if (p === 'search') extra.q = String(req.query.q || '').slice(0, 100);
+    if (p === 'cafes' && slug) {
+      const to = cafeAliasRedirect(slug);
+      if (to) {
+        res.setHeader('Location', to);
+        res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400');
+        return res.status(301).end();
+      }
+    }
+    const tQ = Date.now();
+    let html = renderPage(p, data, extra), status = 200;
+    if (!html) { html = notFound(counts(data)); status = 404; }
+    res.setHeader('Content-Type', 'text/html; charset=utf-8');
+    // Edge cache 5 minutes, then serve the old copy while a fresh one is built in the background.
+    // Past events are dropped at render time and again in the browser (js/site.js, data-end), so a stale copy never shows them.
+    res.setHeader('Cache-Control', status !== 200 || ['admin', 'edit', 'search'].includes(p) ? 'no-store' : 'public, max-age=0, s-maxage=300, stale-while-revalidate=86400');
+    res.setHeader('Server-Timing', `db;dur=${tDb - t0}, extra;dur=${tQ - tDb}, render;dur=${Date.now() - tQ}, region;desc=${process.env.VERCEL_REGION || 'local'}`);
+    return res.status(status).send(html);
+  } catch (e) {
+    console.error('page failed', p, e && e.message);
+    res.setHeader('Cache-Control', 'no-store');
+    return res.status(500).send('The directory is having a moment. Please try again shortly.');
+  }
+}

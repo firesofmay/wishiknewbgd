@@ -1,0 +1,41 @@
+/* Wish I Knew: Board Game Design, design tokens
+   Palette: block-print dyes. Cotton ground, syahi ink, four dyes mapped to the four nav groups. */
+:root{
+  /* ground and ink */
+  --cotton:#F3EEE3;   /* page background, unbleached cotton */
+  --paper:#FBF9F4;    /* cards, header, footer */
+  --rule:#D9D0BE;     /* borders and dividers */
+  --ink:#1D1A17;      /* syahi, main text (14.9:1 on cotton) */
+  --ink-muted:#5A5249;/* secondary text (6.6:1 on cotton) */
+
+  /* dyes: one per nav group */
+  --haldi:#D79F27;    /* Start here; ink text on it, never white */
+  --madder:#A3392B;   /* India: games, designers, publishers and makers, where to buy */
+  --indigo:#22427A;   /* Meet people: events, groups, creators. Also links */
+  --harda:#545E2A;    /* World: publishers, designers */
+
+  /* tints for chips and status (text colour listed beside, all >= 7:1) */
+  --haldi-tint:#F6E6BF;  --haldi-deep:#5C4106;
+  --madder-tint:#F3DED7; --madder-deep:#7E2A1F;
+  --indigo-tint:#DCE2EE; --indigo-deep:#1B3563;
+  --harda-tint:#E3E5CF;  --harda-deep:#3E4620;
+
+  /* status */
+  --status-confirmed-bg:var(--harda-tint); --status-confirmed-fg:var(--harda-deep);
+  --status-expected-bg:var(--haldi-tint);  --status-expected-fg:var(--haldi-deep);
+
+  --link:var(--indigo); --link-hover:var(--indigo-deep);
+
+  /* type */
+  --font-display:"Young Serif",Georgia,serif;  /* single weight 400 */
+  --font-body:Mukta,"Segoe UI",system-ui,sans-serif; /* 400 500 600 700; has Devanagari */
+  --text-body:17px; --leading-body:1.6;
+  --h1:clamp(36px,4.4vw,56px); --h2:clamp(24px,2.6vw,34px); --h3:19px;
+  --kicker:13px; /* 600, uppercase, letter-spacing .1em */
+
+  /* shape */
+  --radius-card:6px; --radius-control:6px; --radius-tile:4px;
+  --shadow-card:0 1px 0 var(--rule);
+  --container:1200px; --gutter:32px; --section-gap:80px; --touch:44px;
+}
+@media (max-width:640px){:root{--gutter:16px;--section-gap:56px}}

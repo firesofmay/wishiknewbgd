@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Menu on a phone</title>
+
+</head>
+<body>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Young+Serif&amp;family=Mukta:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3EEE3;color:#1D1A17;font-family:Mukta,"Segoe UI",system-ui,sans-serif;font-size:17px;line-height:1.6}
+a{color:#22427A}a:hover{color:#1B3563}
+*{box-sizing:border-box}
+.serif{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:-.005em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;width:100%}
+.soft{color:#5A5249}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#5A5249;margin:0}
+.card{background:#FBF9F4;border:1px solid #D9D0BE;border-radius:6px}
+.chip{font:inherit;font-size:14px;font-weight:500;padding:5px 12px;border:1px solid #D9D0BE;border-radius:4px;background:#FBF9F4;color:#1D1A17;display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer;min-height:40px}
+.chip.on{background:#1D1A17;border-color:#1D1A17;color:#F3EEE3}
+.pill{font-size:13px;line-height:1.5;color:#5A5249;background:transparent;border:1px solid #D9D0BE;border-radius:3px;padding:0 7px}
+.btn{font:inherit;font-weight:600;font-size:16px;display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:6px;border:1px solid #1D1A17;background:#1D1A17;color:#F3EEE3;text-decoration:none;cursor:pointer;min-height:44px}
+.btn:hover{color:#F3EEE3;background:#3A342E}
+.btn.ghost{background:transparent;color:#1D1A17;border:1px solid #1D1A17}
+.btn.ghost:hover{color:#1D1A17;background:#FBF9F4}
+.lnk{font-weight:600;font-size:15px;text-decoration:none;display:inline-flex;align-items:center;gap:5px}
+.status{font-size:13px;font-weight:600;border-radius:3px;padding:1px 8px;display:inline-flex;align-items:center;gap:4px}
+.ok{background:#E3E5CF;color:#3E4620}.exp{background:#F6E6BF;color:#5C4106}
+h1,h2,h3,p{margin:0}
+.navbtn{font:inherit;font-size:16px;font-weight:500;color:#1D1A17;background:none;border:0;padding:8px 12px;border-radius:4px;display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer;min-height:44px}
+.navbtn:hover{background:#F3EEE3;color:#1D1A17}
+.navbtn.cur{box-shadow:inset 0 -3px 0 var(--dye)}
+.pat-madder{background:url(../assets/pattern-madder.svg) 0 0/120px}
+.pat-madder-sm{background:url(../assets/pattern-madder.svg) 0 0/60px}
+.pat-madder-dark{background:url(../assets/pattern-madder-dark.svg) 0 0/120px}
+.pat-indigo-dark{background:url(../assets/pattern-indigo.svg) 0 0/120px}
+.pat-haldi{background:url(../assets/pattern-haldi.svg) 0 0/120px}
+.pat-haldi-dark{background:url(../assets/pattern-haldi-dark.svg) 0 0/120px}
+.pat-harda-dark{background:url(../assets/pattern-harda-dark.svg) 0 0/120px}
+
+</style>
+
+<div style="width:390px;height:844px;background:rgba(29,26,23,.5);display:flex;flex-direction:column;justify-content:flex-end">
+<div role="dialog" aria-label="Menu" style="background:#FBF9F4;border-radius:20px 20px 0 0;padding:6px 20px 16px;display:flex;flex-direction:column;max-height:820px">
+<span aria-hidden="true" style="width:40px;height:4px;border-radius:2px;background:#D9D0BE;align-self:center;margin:4px 0 8px"></span>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px"><b style="font-size:17px">Menu</b><a href="MobileHome.html" aria-label="Close menu" style="width:44px;height:44px;border-radius:6px;border:1px solid #D9D0BE;display:grid;place-items:center;color:#1D1A17"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a></div>
+<div style="display:flex;flex-direction:column;padding:12px 0;border-top:1px solid #D9D0BE"><p class="kicker" style="margin-bottom:4px">Start here</p><a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500"><span style="width:28px;flex:none"></span><span style="flex:1">The designer path</span></a><a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500"><span style="width:28px;flex:none"></span><span style="flex:1">Glossary and FAQ</span></a></div><div style="display:flex;flex-direction:column;padding:12px 0;border-top:1px solid #D9D0BE"><p class="kicker" style="margin-bottom:4px">India</p><a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500"><span style="width:28px;height:28px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F3EEE3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5h17v11a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1z"/><path d="M2.5 5.5a1 1 0 0 1 1-1h17a1 1 0 0 1 1 1v3h-19z"/><path d="M10 12.5h4"/></svg></span><span style="flex:1">Games</span><span class="soft" style="font-size:13px">42</span></a><a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500"><span style="width:28px;height:28px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F3EEE3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5l5 5L9 20H4v-5z"/><path d="M12.5 6.5l5 5"/></svg></span><span style="flex:1">Designers</span><span class="soft" style="font-size:13px">21</span></a><a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500"><span style="width:28px;height:28px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F3EEE3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="15" width="17" height="5" rx="1"/><rect x="5.5" y="10" width="13" height="5" rx="1"/><rect x="7.5" y="5" width="9" height="5" rx="1"/></svg></span><span style="flex:1">Publishers and makers</span><span class="soft" style="font-size:13px">26</span></a><a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500"><span style="width:28px;height:28px;border-radius:3px;background:#A3392B;display:grid;place-items:center;flex:none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F3EEE3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8.5h14l-1.2 11a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 11V6.5a3 3 0 0 1 6 0V11"/></svg></span><span style="flex:1">Where to buy</span><span class="soft" style="font-size:13px">13</span></a></div><div style="display:flex;flex-direction:column;padding:12px 0;border-top:1px solid #D9D0BE"><p class="kicker" style="margin-bottom:4px">Meet people</p><a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500"><span style="width:28px;height:28px;border-radius:3px;background:#22427A;display:grid;place-items:center;flex:none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F3EEE3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="M8.5 13.5h2v2h-2z"/></svg></span><span style="flex:1">Events</span><span class="soft" style="font-size:13px">18</span></a><a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500"><span style="width:28px;height:28px;border-radius:3px;background:#22427A;display:grid;place-items:center;flex:none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F3EEE3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(.6 .4) scale(.95)" stroke-width="1.84"><path d="M12 3.2a2.7 2.7 0 0 1 2.7 2.7c0 .9-.4 1.6-1 2.1 2.7.4 5.4 1.3 6 2.5.4.8-.7 1.5-2.7 1.6l2.4 6.3c.2.6-.2 1.1-.8 1.1h-4.3L12 15.8l-2.3 3.7H5.4c-.6 0-1-.5-.8-1.1L7 12.1c-2-.1-3.1-.8-2.7-1.6.6-1.2 3.3-2.1 6-2.5-.6-.5-1-1.2-1-2.1A2.7 2.7 0 0 1 12 3.2z"/></g></svg></span><span style="flex:1">Groups</span><span class="soft" style="font-size:13px">17</span></a><a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500"><span style="width:28px;height:28px;border-radius:3px;background:#22427A;display:grid;place-items:center;flex:none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F3EEE3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg></span><span style="flex:1">Creators and media</span><span class="soft" style="font-size:13px">20</span></a></div><div style="display:flex;flex-direction:column;padding:12px 0;border-top:1px solid #D9D0BE"><p class="kicker" style="margin-bottom:4px">World</p><a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500"><span style="width:28px;height:28px;border-radius:3px;background:#545E2A;display:grid;place-items:center;flex:none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F3EEE3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.6 2.4 14.4 0 17M12 3.5c-2.4 2.6-2.4 14.4 0 17"/></svg></span><span style="flex:1">Publishers</span><span class="soft" style="font-size:13px">28</span></a><a href="#" style="display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:#1D1A17;font-size:16px;font-weight:500"><span style="width:28px;height:28px;border-radius:3px;background:#545E2A;display:grid;place-items:center;flex:none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F3EEE3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span><span style="flex:1">Designers</span><span class="soft" style="font-size:13px">26</span></a></div>
+<a class="btn" href="#" style="justify-content:center;margin-top:12px">Suggest an entry</a>
+</div></div>
+
+
+</body>
+</html>
