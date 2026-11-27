@@ -65,7 +65,7 @@ The dev server listens on port 8774. After editing `css/site.css`, `js/site.js`,
 - Site copy is English or Hinglish only, never Devanagari.
 - Do not use em dashes or en dashes in site copy. Use commas, periods, colons, or hyphens.
 - India-first: Indian entries and context come first.
-- No personal contact details: do not publish personal phone numbers, private emails, or street addresses of private people. Business phone numbers that already belong on the public cafe directory may stay.
+- No personal contact details: do not publish personal phone numbers or street addresses of private people. Emails are allowed only in obfuscated form (for example "name at domain dot com", no raw @ and no mailto links) so scrapers can't harvest them, and only when the person shared it publicly or submitted it for listing (such as the artists form). Business phone numbers that already belong on the public cafe directory may stay.
 - Only official or self-published images, with credit.
 - Do not commit secrets, API keys, tokens, `.env` files, WhatsApp archives, or private messages.
 - Featured cafes are set in `scripts/community-data.config.mjs` (`featured`). Do not hand-edit the generated `api/_data` files to change rank.
