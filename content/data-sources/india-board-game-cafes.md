@@ -111,15 +111,18 @@ _Compiled 24 Nov 2026 for wishiknewbgd.com. Structured for an AI site builder (G
 | 89 | [THE BOARDGAMES CAFE](#the-boardgames-cafe) | Ahmedabad (Bhat, near Gandhinagar) | Board game cafe | 4.6 (102 reviews) |
 | 90 | [Unlocked Cafe](#unlocked-cafe) | Ahmedabad (Navrangpura) | Cafe with a board game library | 4.2 (4953 reviews) |
 | 91 | [One20mins HUB](#one20mins-hub) | Ahmedabad (South Bopal) | Board game cafe | 4.9 (1714 reviews) |
-| 92 | [Anand Boardgame Club (ABC)](#anand-boardgame-club-abc) | Anand (Vallabh Vidyanagar) | Board game club / lounge | 5.0 (232 reviews) |
-| 93 | [Shudon Board Game Club](#shudon-board-game-club) | Gandhinagar (Sargasan) | Board game club / lounge | 4.9 (350 reviews) |
-| 94 | [Geeks' Haveli](#geeks-haveli) | Surat (Athwa) | Board game cafe | 5.0 (11 reviews) |
-| 95 | [Meepleton Board Game Cafe](#meepleton-board-game-cafe) | Bhopal (Kolar Road) | Board game cafe | 4.9 (264 reviews) |
-| 96 | [Roll n Riddle](#roll-n-riddle) | Indore (MR-4, Mahalaxmi Nagar) | Board game cafe | 4.5 (31 reviews) |
-| 97 | [Board And Banter](#board-and-banter) | Dehradun (Banjarawala) | Board game cafe | 4.9 (26 reviews) |
-| 98 | [Play & Platter](#play-platter) | Vijayawada (Patamata) | Board game cafe | 5.0 (284 reviews) |
-| 99 | [Base Camp Board Gaming Cafe](#base-camp-board-gaming-cafe) | Mumbai (Borivali West) | Board game club / lounge | 5.0 (111 reviews) |
-| 100 | [Pages n Play](#pages-n-play-electronic-city) | Bengaluru (Electronic City) | Board game club / lounge | 4.6 (112 reviews) |
+| 92 | [One20mins HUB - SBR](#one20mins-hub-sbr) | Ahmedabad (Thaltej) | Board game cafe | 4.9 (327 reviews) |
+| 93 | [One20mins HUB - Nikol](#one20mins-hub-nikol) | Ahmedabad (Nikol) | Board game cafe | 5.0 (85 reviews) |
+| 94 | [One20mins Hub - Shyamal](#one20mins-hub-shyamal) | Ahmedabad (Shyamal) | Board game cafe | 4.8 (716 reviews) |
+| 95 | [Anand Boardgame Club (ABC)](#anand-boardgame-club-abc) | Anand (Vallabh Vidyanagar) | Board game club / lounge | 5.0 (232 reviews) |
+| 96 | [Shudon Board Game Club](#shudon-board-game-club) | Gandhinagar (Sargasan) | Board game club / lounge | 4.9 (350 reviews) |
+| 97 | [Geeks' Haveli](#geeks-haveli) | Surat (Athwa) | Board game cafe | 5.0 (11 reviews) |
+| 98 | [Meepleton Board Game Cafe](#meepleton-board-game-cafe) | Bhopal (Kolar Road) | Board game cafe | 4.9 (264 reviews) |
+| 99 | [Roll n Riddle](#roll-n-riddle) | Indore (MR-4, Mahalaxmi Nagar) | Board game cafe | 4.5 (31 reviews) |
+| 100 | [Board And Banter](#board-and-banter) | Dehradun (Banjarawala) | Board game cafe | 4.9 (26 reviews) |
+| 101 | [Play & Platter](#play-platter) | Vijayawada (Patamata) | Board game cafe | 5.0 (284 reviews) |
+| 102 | [Base Camp Board Gaming Cafe](#base-camp-board-gaming-cafe) | Mumbai (Borivali West) | Board game club / lounge | 5.0 (111 reviews) |
+| 103 | [Pages n Play](#pages-n-play-electronic-city) | Bengaluru (Electronic City) | Board game club / lounge | 4.6 (112 reviews) |
 
 ## Maharashtra
 
@@ -2725,7 +2728,7 @@ notes: ""
 <a id="one20mins-hub"></a>
 ### One20mins HUB
 
-A highly rated games hub in South Bopal, open till 1 AM.
+A highly rated games hub in South Bopal, open till 1 AM. One20mins also has hubs at SBR, Nikol and Shyamal.
 
 ```yaml
 id: "one20mins-hub"
@@ -2746,10 +2749,94 @@ instagram: "https://www.instagram.com/one20mins/"
 icon_url: ""
 hero_image_url: ""
 founder_or_owner: ""
-blurb: "A highly rated games hub in South Bopal, open till 1 AM."
+blurb: "A highly rated games hub in South Bopal, open till 1 AM. One20mins also has hubs at SBR, Nikol and Shyamal."
 notes: ""
 ```
 
+
+<a id="one20mins-hub-sbr"></a>
+### One20mins HUB - SBR
+
+A One20mins games hub off SBR in Thaltej, open till 1 AM.
+
+```yaml
+id: "one20mins-hub-sbr"
+name: "One20mins HUB - SBR"
+category: "Board game cafe"
+city: "Ahmedabad (Thaltej)"
+state: "Gujarat"
+address: "No 8, FF, Times Square 2, off SBR, Thaltej, Ahmedabad, Gujarat 380059"
+latitude: "23.0449232"
+longitude: "72.5076343"
+google_place_id: "ChIJOa_AlGubXjkRdO5p-EAhEF4"
+google_maps_url: "https://www.google.com/maps/search/?api=1&query=One20mins%20HUB%20-%20SBR%2C%20No%208%2C%20FF%2C%20Times%20Square%202%2C%20off%20SBR%2C%20Thaltej%2C%20Ahmedabad%2C%20Gujarat%20380059&query_place_id=ChIJOa_AlGubXjkRdO5p-EAhEF4"
+phone: "+91 99982 13120"
+hours: "Monday: 11:00 AM - 1:00 AM; Tuesday: 11:00 AM - 1:00 AM; Wednesday: 11:00 AM - 1:00 AM; Thursday: 11:00 AM - 1:00 AM; Friday: 11:00 AM - 1:00 AM; Saturday: 11:00 AM - 1:00 AM; Sunday: 11:00 AM - 1:00 AM"
+google_rating: "4.9 (327 reviews)"
+website: "https://one20mins.com/"
+instagram: "https://www.instagram.com/one20mins/"
+icon_url: ""
+hero_image_url: ""
+founder_or_owner: ""
+blurb: "A One20mins games hub off SBR in Thaltej, open till 1 AM."
+notes: ""
+```
+
+<a id="one20mins-hub-nikol"></a>
+### One20mins HUB - Nikol
+
+A One20mins games hub in Nikol, open till 1 AM.
+
+```yaml
+id: "one20mins-hub-nikol"
+name: "One20mins HUB - Nikol"
+category: "Board game cafe"
+city: "Ahmedabad (Nikol)"
+state: "Gujarat"
+address: "2nd Floor, The Gateway, 235-236, Sardar Patel Ring Rd, near Parekh Hospital, Nikol, Ahmedabad, Gujarat 380049"
+latitude: "23.0431727"
+longitude: "72.6784073"
+google_place_id: "ChIJkTkWNCSHXjkRltaekcGaTDk"
+google_maps_url: "https://www.google.com/maps/search/?api=1&query=One20mins%20HUB%20-%20Nikol%2C%202nd%20Floor%2C%20The%20Gateway%2C%20235-236%2C%20Sardar%20Patel%20Ring%20Rd%2C%20near%20Parekh%20Hospital%2C%20Nikol%2C%20Ahmedabad%2C%20Gujarat%20380049&query_place_id=ChIJkTkWNCSHXjkRltaekcGaTDk"
+phone: "+91 99982 13120"
+hours: "Monday: 11:00 AM - 1:00 AM; Tuesday: 11:00 AM - 1:00 AM; Wednesday: 11:00 AM - 1:00 AM; Thursday: 11:00 AM - 1:00 AM; Friday: 11:00 AM - 1:00 AM; Saturday: 11:00 AM - 1:00 AM; Sunday: 11:00 AM - 1:00 AM"
+google_rating: "5.0 (85 reviews)"
+website: "https://one20mins.com/"
+instagram: "https://www.instagram.com/one20mins/"
+icon_url: ""
+hero_image_url: ""
+founder_or_owner: ""
+blurb: "A One20mins games hub in Nikol, open till 1 AM."
+notes: ""
+```
+
+<a id="one20mins-hub-shyamal"></a>
+### One20mins Hub - Shyamal
+
+A One20mins games hub at Iconic Shyamal, open till 1 AM.
+
+```yaml
+id: "one20mins-hub-shyamal"
+name: "One20mins Hub - Shyamal"
+category: "Board game cafe"
+city: "Ahmedabad (Shyamal)"
+state: "Gujarat"
+address: "Gate No 2, 113, Iconic Shyamal, First Floor, beside Realme, Ahmedabad, Gujarat 380015"
+latitude: "23.0151407"
+longitude: "72.5308423"
+google_place_id: "ChIJJQ8uvFqFXjkR__eDOA0dMBU"
+google_maps_url: "https://www.google.com/maps/search/?api=1&query=One20mins%20Hub%20-%20Shyamal%2C%20Gate%20No%202%2C%20113%2C%20Iconic%20Shyamal%2C%20First%20Floor%2C%20beside%20Realme%2C%20Ahmedabad%2C%20Gujarat%20380015&query_place_id=ChIJJQ8uvFqFXjkR__eDOA0dMBU"
+phone: "+91 99982 13120"
+hours: "Monday: 11:00 AM - 1:00 AM; Tuesday: 11:00 AM - 1:00 AM; Wednesday: 11:00 AM - 1:00 AM; Thursday: 11:00 AM - 1:00 AM; Friday: 11:00 AM - 1:00 AM; Saturday: 11:00 AM - 1:00 AM; Sunday: 11:00 AM - 1:00 AM"
+google_rating: "4.8 (716 reviews)"
+website: "https://one20mins.com/"
+instagram: "https://www.instagram.com/one20mins/"
+icon_url: ""
+hero_image_url: ""
+founder_or_owner: ""
+blurb: "A One20mins games hub at Iconic Shyamal, open till 1 AM."
+notes: ""
+```
 <a id="anand-boardgame-club-abc"></a>
 ### Anand Boardgame Club (ABC)
 
