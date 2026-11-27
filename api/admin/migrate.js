@@ -9,15 +9,16 @@ import { migrateV10 } from '../../lib/migrate_v10.js';
 import { migrateV11 } from '../../lib/migrate_v11.js';
 import { migrateV12 } from '../../lib/migrate_v12.js';
 import { migrateV13 } from '../../lib/migrate_v13.js';
+import { migrateV14 } from '../../lib/migrate_v14.js';
 
 // POST /api/admin/migrate   headers: Authorization: Bearer <SYNC_TOKEN or ADMIN_TOKEN>, optional x-dry-run: 1
-// Applies the fixed, additive field migration in lib/migrate_v04.js, or with header x-migration: v05 / v06 / v07 / v08 / v09 / v10 / v11 / v12 / v13
+// Applies the fixed, additive field migration in lib/migrate_v04.js, or with header x-migration: v05 / v06 / v07 / v08 / v09 / v10 / v11 / v12 / v13 / v14
 // the matching later migration. All are safe to run more than once.
 export default async function handler(req, res) {
   if (!requireToken(req, res, ['SYNC_TOKEN', 'ADMIN_TOKEN'])) return;
   if (req.method !== 'POST') return res.status(405).json({ error: 'Use POST.' });
   const dry = req.headers['x-dry-run'] === '1';
   const which = req.headers['x-migration'];
-  const out = which === 'v13' ? await migrateV13(q, { dry }) : which === 'v12' ? await migrateV12(q, { dry }) : which === 'v11' ? await migrateV11(q, { dry }) : which === 'v10' ? await migrateV10(q, { dry }) : which === 'v09' ? await migrateV09(q, { dry }) : which === 'v08' ? await migrateV08(q, { dry }) : which === 'v07' ? await migrateV07(q, { dry }) : which === 'v06' ? await migrateV06(q, { dry }) : which === 'v05' ? await migrateV05(q, { dry }) : await migrate(q, { dry });
+  const out = which === 'v14' ? await migrateV14(q, { dry }) : which === 'v13' ? await migrateV13(q, { dry }) : which === 'v12' ? await migrateV12(q, { dry }) : which === 'v11' ? await migrateV11(q, { dry }) : which === 'v10' ? await migrateV10(q, { dry }) : which === 'v09' ? await migrateV09(q, { dry }) : which === 'v08' ? await migrateV08(q, { dry }) : which === 'v07' ? await migrateV07(q, { dry }) : which === 'v06' ? await migrateV06(q, { dry }) : which === 'v05' ? await migrateV05(q, { dry }) : await migrate(q, { dry });
   return res.status(200).json({ ok: !out.error, dry, ...out });
 }
