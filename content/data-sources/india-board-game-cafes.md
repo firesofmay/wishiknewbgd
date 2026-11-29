@@ -719,7 +719,7 @@ notes: "Hosts scheduled events; check Instagram or message before visiting."
 <a id="board-game-library-pimpri-chinchwad"></a>
 ### Board Game Library
 
-A board game cafe and community space in Bhosari where you can play with friends or strangers, with snacks and drinks included in the session fee.
+A cozy corner penthouse cafe in Bhosari, PCMC, steps from the metro, with games from strategy to deduction. Come solo or with friends for the games, the company and the view. The session fee includes snacks and drinks.
 
 ```yaml
 id: "board-game-library-pimpri-chinchwad"
@@ -736,11 +736,11 @@ phone: "+91 99754 47797"
 hours: ""
 google_rating: "4.9 (106 reviews)"
 website: "https://cardboardstudio.in/"
-instagram: ""
+instagram: "https://www.instagram.com/board_game.library"
 icon_url: ""
 hero_image_url: ""
 founder_or_owner: ""
-blurb: "A board game cafe and community space in Bhosari where you can play with friends or strangers, with snacks and drinks included in the session fee."
+blurb: "A cozy corner penthouse cafe in Bhosari, PCMC, steps from the metro, with games from strategy to deduction. Come solo or with friends for the games, the company and the view. The session fee includes snacks and drinks."
 notes: "Reported sessions of about Rs 350-450 including snacks and drinks (Times of India)."
 ```
 
