@@ -5,7 +5,7 @@ export const DATASETS = [
     key: 'cafes',
     file: 'india-board-game-cafes.md',
     out: 'cafes',
-    expected: 117,
+    expected: 119,
     required: ['id', 'name', 'category', 'city', 'state', 'google_maps_url', 'blurb'],
     // Self-hosted copies of icon_url / hero_image_url (made by the image step; credit kept). Missing = placeholder.
     images: 'scripts/cafe-images.json',

@@ -16,15 +16,16 @@ import { migrateV17 } from '../../lib/migrate_v17.js';
 import { migrateV18 } from '../../lib/migrate_v18.js';
 import { migrateV19 } from '../../lib/migrate_v19.js';
 import { migrateV20 } from '../../lib/migrate_v20.js';
+import { migrateV21 } from '../../lib/migrate_v21.js';
 
 // POST /api/admin/migrate   headers: Authorization: Bearer <SYNC_TOKEN or ADMIN_TOKEN>, optional x-dry-run: 1
-// Applies the fixed, additive field migration in lib/migrate_v04.js, or with header x-migration: v05 / v06 / v07 / v08 / v09 / v10 / v11 / v12 / v13 / v14 / v15 / v16 / v17 / v18 / v19 / v20
+// Applies the fixed, additive field migration in lib/migrate_v04.js, or with header x-migration: v05 / v06 / v07 / v08 / v09 / v10 / v11 / v12 / v13 / v14 / v15 / v16 / v17 / v18 / v19 / v20 / v21
 // the matching later migration. All are safe to run more than once.
 export default async function handler(req, res) {
   if (!requireToken(req, res, ['SYNC_TOKEN', 'ADMIN_TOKEN'])) return;
   if (req.method !== 'POST') return res.status(405).json({ error: 'Use POST.' });
   const dry = req.headers['x-dry-run'] === '1';
   const which = req.headers['x-migration'];
-  const out = which === 'v20' ? await migrateV20(q, { dry }) : which === 'v19' ? await migrateV19(q, { dry }) : which === 'v18' ? await migrateV18(q, { dry }) : which === 'v17' ? await migrateV17(q, { dry }) : which === 'v16' ? await migrateV16(q, { dry }) : which === 'v15' ? await migrateV15(q, { dry }) : which === 'v14' ? await migrateV14(q, { dry }) : which === 'v13' ? await migrateV13(q, { dry }) : which === 'v12' ? await migrateV12(q, { dry }) : which === 'v11' ? await migrateV11(q, { dry }) : which === 'v10' ? await migrateV10(q, { dry }) : which === 'v09' ? await migrateV09(q, { dry }) : which === 'v08' ? await migrateV08(q, { dry }) : which === 'v07' ? await migrateV07(q, { dry }) : which === 'v06' ? await migrateV06(q, { dry }) : which === 'v05' ? await migrateV05(q, { dry }) : await migrate(q, { dry });
+  const out = which === 'v21' ? await migrateV21(q, { dry }) : which === 'v20' ? await migrateV20(q, { dry }) : which === 'v19' ? await migrateV19(q, { dry }) : which === 'v18' ? await migrateV18(q, { dry }) : which === 'v17' ? await migrateV17(q, { dry }) : which === 'v16' ? await migrateV16(q, { dry }) : which === 'v15' ? await migrateV15(q, { dry }) : which === 'v14' ? await migrateV14(q, { dry }) : which === 'v13' ? await migrateV13(q, { dry }) : which === 'v12' ? await migrateV12(q, { dry }) : which === 'v11' ? await migrateV11(q, { dry }) : which === 'v10' ? await migrateV10(q, { dry }) : which === 'v09' ? await migrateV09(q, { dry }) : which === 'v08' ? await migrateV08(q, { dry }) : which === 'v07' ? await migrateV07(q, { dry }) : which === 'v06' ? await migrateV06(q, { dry }) : which === 'v05' ? await migrateV05(q, { dry }) : await migrate(q, { dry });
   return res.status(200).json({ ok: !out.error, dry, ...out });
 }

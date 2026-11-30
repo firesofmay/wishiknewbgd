@@ -14,7 +14,7 @@ _Compiled 24 Nov 2026 for wishiknewbgd.com. Structured for an AI site builder (G
 - Empty values mean not found, not 'none'.
 - `status` is optional. Leave it off for an open cafe, or set it to `closed`. Closed cafes stay in this file and on a small 'This cafe has closed' page, but they are hidden from the map, lists, counts, sitemap and city or state pages.
 
-**Total listed: 117 venues** (112 open, 5 closed) across 14 states/UTs, plus 9 cafes-with-games (appendix A), 7 community organisers (appendix B) and names in appendix C. The Board Game Castle was merged into Castle of Games on 26 Nov 2026. Three Chennai cafes were marked closed the same day after a local reader report. On 28 Nov 2026 a Google Maps reconcile added 14 venues and marked Creeda (Mumbai) and Boardroom Cafe (Kalyan Nagar, Bengaluru) closed.
+**Total listed: 119 venues** (114 open, 5 closed) across 14 states/UTs, plus 9 cafes-with-games (appendix A), 5 community organisers (appendix B) and names in appendix C. The Board Game Castle was merged into Castle of Games on 26 Nov 2026. Three Chennai cafes were marked closed the same day after a local reader report. On 28 Nov 2026 a Google Maps reconcile added 14 venues and marked Creeda (Mumbai) and Boardroom Cafe (Kalyan Nagar, Bengaluru) closed. On 30 Nov 2026, Gamerheads and Bored.Gamers.In in Kolkata were added from the Board Games India retailers list after a Maps check showed both open.
 
 ## Summary table
 
@@ -123,6 +123,8 @@ _Compiled 24 Nov 2026 for wishiknewbgd.com. Structured for an AI site builder (G
 | 101 | [Play & Platter](#play-platter) | Vijayawada (Patamata) | Board game cafe | 5.0 (284 reviews) |
 | 102 | [Base Camp Board Gaming Cafe](#base-camp-board-gaming-cafe) | Mumbai (Borivali West) | Board game club / lounge | 5.0 (111 reviews) |
 | 103 | [Pages n Play](#pages-n-play-electronic-city) | Bengaluru (Electronic City) | Board game club / lounge | 4.6 (112 reviews) |
+| 104 | [Gamerheads](#gamerheads) | Kolkata (Park Circus / Ballygunge) | Board game club / lounge | 5.0 (13 reviews) |
+| 105 | [Bored.Gamers.In](#bored-gamers-in) | Kolkata (Esplanade / Bentinck Street) | Board game club / lounge | 5.0 (34 reviews) |
 
 ## Maharashtra
 
@@ -3005,6 +3007,63 @@ blurb: "A Salt Lake cafe with 70+ games, dedicated mahjong tables, sports screen
 notes: ""
 ```
 
+
+<a id="gamerheads"></a>
+### Gamerheads
+
+A Park Circus board game club that hosts in-person game nights and teaches new titles.
+
+```yaml
+id: "gamerheads"
+name: "Gamerheads"
+category: "Board game club / lounge"
+city: "Kolkata (Park Circus / Ballygunge)"
+state: "West Bengal"
+address: "4A, Ashoka Towers, 11A Palm Avenue, Park Circus, Ballygunge, Kolkata, West Bengal 700019"
+latitude: "22.535488"
+longitude: "88.369682"
+google_place_id: "ChIJPzS50Ht3AjoRDa3437_RWYM"
+google_maps_url: "https://www.google.com/maps/search/?api=1&query=Gamerheads%2C%204A%2C%20Ashoka%20Towers%2C%2011A%2C%20Palm%20Ave%2C%20Park%20Circus%2C%20Ballygunge%2C%20Kolkata%2C%20West%20Bengal%20700019&query_place_id=ChIJPzS50Ht3AjoRDa3437_RWYM"
+phone: "+91 94331 31619"
+hours: ""
+google_rating: "5.0 (13 reviews)"
+website: ""
+instagram: ""
+icon_url: ""
+hero_image_url: ""
+founder_or_owner: ""
+blurb: "A Park Circus board game club that hosts in-person game nights and teaches new titles."
+notes: ""
+```
+
+<a id="bored-gamers-in"></a>
+### Bored.Gamers.In
+
+An Esplanade board game club offering rentals, gifting and hosted events, open daily 10:00 AM to 5:00 PM.
+
+```yaml
+id: "bored-gamers-in"
+name: "Bored.Gamers.In"
+category: "Board game club / lounge"
+city: "Kolkata (Esplanade / Bentinck Street)"
+state: "West Bengal"
+address: "2nd Floor, A. C. Mansion, 72 Bentinck Street, Esplanade, Kolkata, West Bengal 700013"
+latitude: "22.569927"
+longitude: "88.353327"
+google_place_id: "ChIJ79m6EfN3AjoRGuBQpLq92Vg"
+google_maps_url: "https://www.google.com/maps/search/?api=1&query=Bored.Gamers.In%2C%202nd%20Floor%2C%20A.%20C.%20Mansion%2C%2072%2C%20Bentinck%20St%2C%20Esplanade%2C%20Kolkata%2C%20West%20Bengal%20700013&query_place_id=ChIJ79m6EfN3AjoRGuBQpLq92Vg"
+phone: "+91 98300 69116"
+hours: "Daily 10:00 AM-5:00 PM"
+google_rating: "5.0 (34 reviews)"
+website: ""
+instagram: ""
+icon_url: ""
+hero_image_url: ""
+founder_or_owner: ""
+blurb: "An Esplanade board game club offering rentals, gifting and hosted events, open daily 10:00 AM to 5:00 PM."
+notes: ""
+```
+
 ## Gujarat
 
 <a id="the-boardgames-cafe"></a>
@@ -3453,8 +3512,6 @@ notes: ""
 
 | Name | City | What they do | Founder / host | Google Maps |
 |---|---|---|---|---|
-| Gamerheads | Kolkata | Board game events and meetups for private and public groups. | Nupur and Harsh (per Google reviews) | [map](https://www.google.com/maps/search/?api=1&query=Gamerheads%2C%204A%2C%20Ashoka%20Towers%2C%2011A%2C%20Palm%20Ave%2C%20Park%20Circus%2C%20Ballygunge%2C%20Kolkata%2C%20West%20Bengal%20700019&query_place_id=ChIJPzS50Ht3AjoRDa3437_RWYM) |
-| Bored.Gamers.In | Kolkata | Board game rentals, gifting and hosted events. | Pooja (per Google reviews) | [map](https://www.google.com/maps/search/?api=1&query=Bored.Gamers.In%2C%202nd%20Floor%2C%20A.%20C.%20Mansion%2C%2072%2C%20Bentinck%20St%2C%20Esplanade%2C%20Kolkata%2C%20West%20Bengal%20700013&query_place_id=ChIJ79m6EfN3AjoRGuBQpLq92Vg) |
 | Victory Point Board Games (@vipo_boardgames) | Bengaluru | Community running about four meetups a week across the city since 2017. | Rohith Dabbiru (Deccan Herald) |  |
 | Roll the Dice (@rollthedice_in) | Bengaluru | Revives traditional Indian board games (Pagade, Aadu Huli, Chowka Bara, Pallanguli). | Tanushri S N and Shashishekhar S (The Better India / Deccan Herald) |  |
 | All Things Fun (ATF) | Delhi NCR | Organises board gaming meetups across Delhi NCR cafes. | Shrey Pandey (Business Standard) |  |
