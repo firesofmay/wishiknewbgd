@@ -29,7 +29,7 @@ export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Use POST.' });
   const dry = req.headers['x-dry-run'] === '1';
   const which = req.headers['x-migration'];
-  // v24 is a draft until Mayank approves it. Never apply it from a preview or local deploy, because those share the production database.
+  // Never apply v24 from a preview or local deploy, because those share the production database.
   if (which === 'v24' && !dry && process.env.VERCEL_ENV !== 'production') {
     return res.status(403).json({ error: 'v24 can only be applied on production after approval. Use x-dry-run: 1 to preview the plan.' });
   }
