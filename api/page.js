@@ -1,6 +1,6 @@
 import { allApproved, q } from '../lib/db.js';
 import { renderPage, notFound } from '../lib/render.js';
-import { counts } from '../lib/model.js';
+import { counts, todayIST, isListedEvent } from '../lib/model.js';
 import { cafeAliasRedirect } from '../lib/community.js';
 
 export default async function handler(req, res) {
@@ -34,11 +34,19 @@ export default async function handler(req, res) {
       }
     }
     const tQ = Date.now();
+    if (p === 'events' && slug) {
+      const e = data.events.find((x) => x._slug === slug);
+      if (e && !isListedEvent(e, todayIST())) {
+        res.setHeader('Location', '/events');
+        res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=300, stale-while-revalidate=600');
+        return res.status(302).end();
+      }
+    }
     let html = renderPage(p, data, extra), status = 200;
     if (!html) { html = notFound(counts(data)); status = 404; }
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     // Edge cache 5 minutes, then serve the old copy while a fresh one is built in the background.
-    // Past events are dropped at render time and again in the browser (js/site.js, data-end), so a stale copy never shows them.
+    // Events stay listed for 7 days after they end, then drop at render time. js/site.js also hides rows past data-hide-after, so a stale cached copy never keeps them.
     res.setHeader('Cache-Control', status !== 200 || ['admin', 'edit', 'search'].includes(p) ? 'no-store' : 'public, max-age=0, s-maxage=300, stale-while-revalidate=86400');
     res.setHeader('Server-Timing', `db;dur=${tDb - t0}, extra;dur=${tQ - tDb}, render;dur=${Date.now() - tQ}, region;desc=${process.env.VERCEL_REGION || 'local'}`);
     return res.status(status).send(html);

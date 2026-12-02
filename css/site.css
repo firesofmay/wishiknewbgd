@@ -33,7 +33,7 @@ img{max-width:100%}
 .lnk svg{width:16px;height:16px}
 .status{font-size:13px;font-weight:600;border-radius:3px;padding:1px 8px;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
 .status svg{width:14px;height:14px}
-.ok{background:#E3E5CF;color:#3E4620}.exp{background:#F6E6BF;color:#5C4106}.rec{background:#DCE2EE;color:#1B3563}
+.ok{background:#E3E5CF;color:#3E4620}.exp{background:#F6E6BF;color:#5C4106}.rec{background:#DCE2EE;color:#1B3563}.was{background:#E8E4DC;color:#4A453E}
 h1,h2,h3,p{margin:0}
 .todo{font-family:ui-monospace,Menlo,monospace;font-size:.86em;color:#7E2A1F;background:#F3DED7;border-radius:3px;padding:0 4px}
 .vh{position:absolute!important;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

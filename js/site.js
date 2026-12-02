@@ -1,8 +1,12 @@
 (function(){
   var $=function(s,r){return (r||document).querySelector(s);},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s));};
-  // Pages are cached at the edge, so hide any event whose last day has passed (date in India time).
+  // Pages are cached at the edge. Hide a row only after its 7-day keep-until date (data-hide-after). Until then, mark ended rows as Past.
   (function(){var t=new Date(Date.now()+330*60000).toISOString().slice(0,10);
-    $$('[data-end]').forEach(function(el){if(el.getAttribute('data-end')<t)el.classList.add('past');});
+    $$('[data-end]').forEach(function(el){
+      var end=el.getAttribute('data-end'), hide=el.getAttribute('data-hide-after')||end;
+      if(hide<t)el.classList.add('past');
+      else if(end<t){el.classList.add('ended');var pill=el.querySelector('.status.ok');if(pill){pill.className='status was';pill.textContent='Past';}}
+    });
     $$('[data-pane="list"] section').forEach(function(s){if(s.querySelector('.evcard')&&!s.querySelector('.evcard:not(.past)'))s.classList.add('past');});
     $$('.months .card').forEach(function(c){if(c.querySelector('[data-end]')&&!c.querySelector('[data-end]:not(.past)'))c.classList.add('past');});})();
   // header dropdowns

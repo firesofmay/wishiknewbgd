@@ -1,6 +1,6 @@
 import crypto from 'node:crypto';
 import { allApproved } from '../lib/db.js';
-import { SITE, SEC, entryUrl, searchIndex } from '../lib/model.js';
+import { SITE, SEC, entryUrl, searchIndex, todayIST, isListedEvent } from '../lib/model.js';
 import { cafeSitemapUrls } from '../lib/community.js';
 
 // GET /search-index.json (minimal fields for Ctrl/Cmd K search) and /sitemap.xml (f=sitemap).
@@ -51,7 +51,7 @@ async function sitemap(req, res) {
   try {
     const d = await allApproved();
     const urls = ['/', '/start-here', '/india', '/meet-people', '/world', '/about', '/changes', '/submit'];
-    for (const key of Object.keys(SEC)) { urls.push(`/${SEC[key].path}`); for (const e of d[key]) urls.push(entryUrl(key, e)); }
+    for (const key of Object.keys(SEC)) { urls.push(`/${SEC[key].path}`); for (const e of d[key]) { if (key === 'events' && !isListedEvent(e, todayIST())) continue; urls.push(entryUrl(key, e)); } }
     urls.push(...cafeSitemapUrls());
     const lastmod = (u) => { const key = Object.keys(SEC).find((k) => u.startsWith(`/${SEC[k].path}/`)); const e = key && d[key].find((x) => u === entryUrl(key, x)); if (u.startsWith('/community/cafes/')) return '<lastmod>2026-11-24</lastmod>'; return e && /^\d{4}-\d{2}(-\d{2})?$/.test(e.last_checked || '') ? `<lastmod>${e.last_checked}</lastmod>` : ''; };
     const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE}${u}</loc>${lastmod(u)}</url>`).join('\n')}\n</urlset>\n`;
