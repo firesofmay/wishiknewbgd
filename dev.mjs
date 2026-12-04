@@ -9,7 +9,7 @@ http.createServer(async (req, res) => {
   const red = cfg.redirects.find((r) => r.source === p);
   if (red) { res.statusCode = 308; res.setHeader('Location', red.destination + u.search); return res.end(); }
   const secs = 'indian-games|indian-designers|artists-and-illustrators|publishers-and-makers|make-your-game|where-to-buy|events|groups|creators|world-publishers|world-designers';
-  const pages = 'india|meet-people|world|start-here|about|changes|open-data|search|submit|edit|admin|menu';
+  const pages = 'india|meet-people|world|start-here|about|changes|whats-new|open-data|search|submit|edit|admin|menu';
   const fixed = { '/': ['page', { p: 'index' }], '/sitemap.xml': ['data', { f: 'sitemap' }], '/events.ics': ['ics', {}], '/data.json': ['data', { f: 'json' }], '/data.csv': ['data', { f: 'csv' }], '/search-index.json': ['data', { f: 'index' }] };
   const isStatic = fs.existsSync(path.join(root, p)) && !fs.statSync(path.join(root, p)).isDirectory();
   if (fixed[p]) { Object.assign(query, fixed[p][1]); p = '/api/' + fixed[p][0]; }
