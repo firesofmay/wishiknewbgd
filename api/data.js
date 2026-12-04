@@ -50,7 +50,7 @@ export default async function handler(req, res) {
 async function sitemap(req, res) {
   try {
     const d = await allApproved();
-    const urls = ['/', '/start-here', '/india', '/meet-people', '/world', '/about', '/changes', '/submit'];
+    const urls = ['/', '/start-here', '/india', '/meet-people', '/world', '/about', '/changes', '/whats-new', '/submit'];
     for (const key of Object.keys(SEC)) { urls.push(`/${SEC[key].path}`); for (const e of d[key]) { if (key === 'events' && !isListedEvent(e, todayIST())) continue; urls.push(entryUrl(key, e)); } }
     urls.push(...cafeSitemapUrls());
     const lastmod = (u) => { const key = Object.keys(SEC).find((k) => u.startsWith(`/${SEC[k].path}/`)); const e = key && d[key].find((x) => u === entryUrl(key, x)); if (u.startsWith('/community/cafes/')) return '<lastmod>2026-11-24</lastmod>'; return e && /^\d{4}-\d{2}(-\d{2})?$/.test(e.last_checked || '') ? `<lastmod>${e.last_checked}</lastmod>` : ''; };
