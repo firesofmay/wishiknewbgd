@@ -2,9 +2,17 @@
 
 Live site: [https://wishiknewbgd.com](https://wishiknewbgd.com)
 
-A free, India-first directory and field guide for board game makers. This repository is the current site source. It matches production deploy `dpl_8FZ8X1A6HPu5rNPTXRPpm3ExttmV` (26 Nov 2026, 9:38 PM IST), plus the build inputs and drafts that are not shipped to Vercel.
+A free, India-first directory and field guide for board game makers. This repository is the current site source. It matches the production deploy of 26 Nov 2026, 9:38 PM IST, plus build inputs that are not shipped to Vercel.
 
 The older working folder had many past versions, screenshots, and private files. Those were left out of this repo on purpose.
+
+## Drafts and ops notes
+
+Unpublished guide drafts, launch post drafts, the unpublished creators and conventions research, the deploy log (`DEPLOY_LOG.md`) and the Resend setup notes (`NOTES_resend.md`) live in the private repo `firesofmay/wishiknewbgd-drafts`, not here. They were also scrubbed from this repo's history.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Cafe, event and maker listings are facts collected from official sources and linked back to them. Logos and images belong to their owners and are used with credit.
 
 ## Folder layout
 
@@ -13,17 +21,13 @@ The site itself sits at the repo root (this used to live in a local folder calle
 - `api/` - Vercel functions. `api/page.js` renders pages. `api/_data/` holds generated cafe data bundled into the page function. `api/admin/` is the review queue, digest, sheet sync, setup, and migrations.
 - `lib/` - shared code: models, rendering, community cafe helpers, field lists, and one-off migrations (`lib/migrate_vNN.js`).
 - `assets/`, `css/`, `js/`, `images/` - static files. Official entry images are under `images/`. Share cards are under `assets/og/`.
-- `content/data-sources/` - markdown sources for community data (one YAML block per entry). Not deployed.
+- `content/data-sources/` - markdown source for the cafe directory (one YAML block per entry). Not deployed.
 - `data/` - generated JSON from the importer, currently `cafes.json`. Not deployed.
 - `scripts/` - the community importer, cafe image map, and deploy helpers (`build_prod_body.py`, `known_shas.json`, the current production tree).
 - `seed/seed.js` - used once to fill an empty Postgres database. Live pages read approved rows from the database, not this file.
 - `vercel.json` - routes, redirects, headers, and the 12 function mappings.
 - `dev.mjs` - local server (port 8774). Not deployed.
-- `DEPLOY_LOG.md` - append-only record of production deploys.
-- `NOTES_resend.md` - how Resend is wired (no API keys in that file).
 - `docs/site-readme.md` - earlier technical notes for this codebase.
-- `guides_draft/` - unpublished guide drafts, waiting for review. Do not publish these until the owner says so.
-- `launch/` - launch post drafts and final social images. Large map GeoJSON intermediates were left out.
 - `design_handoff/` - original design tokens, HTML, icons, and screen mockups.
 
 ## How data flows
@@ -39,9 +43,9 @@ Closed cafes stay in the cafe data with `status: closed`. They get a small "This
 
 ## How deploys work
 
-- Vercel project: `wishiknewbgd` (`prj_yyMpogSMrLfiJSUPTBDLDlIJFMxj`), Hobby plan.
+- Vercel project: `wishiknewbgd`, Hobby plan.
 - Hobby allows 12 serverless functions. Stay at 12. That is why `/sitemap.xml` is served by `api/data.js` (`f=sitemap`) instead of its own function. The twelve functions are the files under `api/` and `api/admin/` (not `api/_data/`).
-- Always build on top of the latest production deploy. Check production first. After a deploy, append an entry to `DEPLOY_LOG.md`.
+- Always build on top of the latest production deploy. Check production first. After a deploy, append an entry to `DEPLOY_LOG.md` in the private drafts repo.
 - Production bodies are built with:
 
   `python3 scripts/build_prod_body.py scripts/prod_tree_dpl_8FZ8.json /tmp/wishiknew-deploy`
@@ -69,5 +73,5 @@ The dev server listens on port 8774. After editing `css/site.css`, `js/site.js`,
 - Only official or self-published images, with credit.
 - Do not commit secrets, API keys, tokens, `.env` files, WhatsApp archives, or private messages.
 - Featured cafes are set in `scripts/community-data.config.mjs` (`featured`). Do not hand-edit the generated `api/_data` files to change rank.
-- Creators and Conventions are later phases. Do not publish those sections until the owner says to go ahead.
-- Guide drafts in `guides_draft/` are not live. Wait for review before shipping them.
+- Creators and Conventions are later phases, with their research kept in the private drafts repo. Do not publish those sections until the owner says to go ahead.
+- Guide drafts are not live. They live in the private drafts repo; wait for review before shipping them.
