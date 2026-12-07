@@ -394,6 +394,14 @@
       "destination": "/api/page?p=cafes&slug=:slug"
     },
     {
+      "source": "/guides",
+      "destination": "/api/page?p=guides"
+    },
+    {
+      "source": "/guides/:slug",
+      "destination": "/api/page?p=guides&slug=:slug"
+    },
+    {
       "source": "/:path((?!api/|assets/|css/|js/|images/).*)",
       "destination": "/api/page?p=404"
     }

@@ -167,3 +167,15 @@
   });
   window.addEventListener('pageshow',hide);
 })();
+// Copy a guide prompt. Prefer the Clipboard API, with a fallback for older browsers.
+(function(){
+  function copied(btn){var prev=btn.getAttribute('data-label')||btn.textContent;btn.setAttribute('data-copied','1');btn.textContent='Copied';setTimeout(function(){btn.removeAttribute('data-copied');btn.textContent=prev;},1600);}
+  function write(text){if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(text);return new Promise(function(res,rej){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();try{document.execCommand('copy')?res():rej();}catch(e){rej(e);}finally{document.body.removeChild(ta);}});}
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest&&e.target.closest('[data-guide-copy]');
+    if(!btn)return;
+    var code=btn.closest('.guide-code')&&btn.closest('.guide-code').querySelector('pre code');
+    if(!code)return;
+    write(code.textContent).then(function(){copied(btn);}).catch(function(){btn.textContent='Copy failed';});
+  });
+})();

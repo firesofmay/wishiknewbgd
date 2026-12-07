@@ -13,6 +13,8 @@ http.createServer(async (req, res) => {
   const fixed = { '/': ['page', { p: 'index' }], '/sitemap.xml': ['data', { f: 'sitemap' }], '/events.ics': ['ics', {}], '/data.json': ['data', { f: 'json' }], '/data.csv': ['data', { f: 'csv' }], '/search-index.json': ['data', { f: 'index' }] };
   const isStatic = fs.existsSync(path.join(root, p)) && !fs.statSync(path.join(root, p)).isDirectory();
   if (fixed[p]) { Object.assign(query, fixed[p][1]); p = '/api/' + fixed[p][0]; }
+  else if (p === '/guides') { query.p = 'guides'; p = '/api/page'; }
+  else if ((m = p.match(/^\/guides\/([^/]+)$/))) { query.p = 'guides'; query.slug = m[1]; p = '/api/page'; }
   else if (p === '/community') { query.p = 'community'; p = '/api/page'; }
   else if (p === '/community/cafes') { query.p = 'cafes'; p = '/api/page'; }
   else if ((m = p.match(/^\/community\/cafes\/([^/]+)$/))) { query.p = 'cafes'; query.slug = m[1]; p = '/api/page'; }
