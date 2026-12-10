@@ -16,11 +16,11 @@ Do note that while it can be super smart in finding logical flaws, it can't tell
 
 ## What you'll need
 
-A laptop with Chrome, Edge or Safari (a phone is too small), your rules written out, 1 to 2 hours the first time, and an AI chat tool. The free plan is enough to start. Prices are as of December 2026, so check before you pay.
+A laptop with Chrome, Edge or Safari (a phone is too small), your rules written out, 1 to 2 hours the first time, and an AI chat tool. The free plan is enough to start.
 
-- [**Claude**](https://claude.ai)**:** free, with limits. Pro is $20 a month, or $17 a month if you pay for a year (tax may be added in India). The page opens as an artifact beside the chat. I've used it for my own game simulations, and it handles long rulebooks well.
-- [**ChatGPT**](https://chatgpt.com)**:** free, with limits. In India, Go is ₹399 a month and Plus is ₹1,999 a month. Press **Preview** on the code block. (This used to be called Canvas.)
-- [**Gemini**](https://gemini.google.com)**:** free, with limits. Canvas works on the free plan. Google AI Pro is ₹1,950 a month, and Google AI Plus is ₹399 a month. Below the prompt bar, select **Canvas**, then preview.
+- [**Claude**](https://claude.ai)**:** free, with limits. The page opens as an artifact beside the chat. I've used it for my own game simulations, and it handles long rulebooks well.
+- [**ChatGPT**](https://chatgpt.com)**:** free, with limits. Press **Preview** on the code block. (This used to be called Canvas.)
+- [**Gemini**](https://gemini.google.com)**:** free, with limits. Canvas works on the free plan. Below the prompt bar, select **Canvas**, then preview.
 
 Any of these will do. If one gets stuck, try another. If you hit the limit, wait a few hours, or pay for one month and cancel. If you only see code, say: "Show this as a working preview I can click."
 

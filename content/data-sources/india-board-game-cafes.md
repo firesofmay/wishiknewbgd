@@ -181,7 +181,7 @@ icon_url: ""
 hero_image_url: ""
 founder_or_owner: ""
 blurb: "Dombivli's pioneer board game cafe, claiming 1000+ games, with tournaments and a strong regulars community."
-notes: "Reported play fee Rs 100-150 per person per hour (Google reviews)."
+notes: ""
 ```
 
 <a id="kingdom-of-boardgames"></a>
@@ -265,7 +265,7 @@ icon_url: ""
 hero_image_url: ""
 founder_or_owner: ""
 blurb: "An all-day cafe in Lokhandwala with a deep shelf of modern and hard-to-find games, low floor seating and staff who teach rules. Regularly named among Mumbai's best board game cafes."
-notes: "Play fee reported as about Rs 150 per person per hour (Google reviews)."
+notes: ""
 ```
 
 <a id="the-boardgame-tavern-bgt"></a>
@@ -519,7 +519,7 @@ icon_url: ""
 hero_image_url: ""
 founder_or_owner: "Ronak Chitalia and Neerav Rukhana (Deccan Chronicle). Note: Homegrown describes the Chai & Games cafe as owned by a group of women, so confirm before publishing."
 blurb: "A cosy board game club set up by Mumbai games company Chai & Games, with 250+ games, complimentary tea and a special focus on Indian-designed games. Volunteers teach every game."
-notes: "Previously known as the Chai & Games cafe. Reported pricing: about Rs 100 first hour, day passes available (Google reviews)."
+notes: "Previously known as the Chai & Games cafe."
 ```
 
 <a id="gameflix-entertainment-gameflix-cafe"></a>
@@ -659,7 +659,7 @@ icon_url: ""
 hero_image_url: ""
 founder_or_owner: ""
 blurb: "A Thane board game cafe pairing an extensive library with a Mexican-leaning menu (birria tacos get a lot of love). Hourly play or a full-day pass."
-notes: "Reported pricing: Rs 120 per person per hour or Rs 450 day pass (Google reviews)."
+notes: ""
 ```
 
 <a id="banana-board-game-club-and-events"></a>
@@ -743,7 +743,7 @@ icon_url: ""
 hero_image_url: ""
 founder_or_owner: ""
 blurb: "A cozy corner penthouse cafe in Bhosari, PCMC, steps from the metro, with games from strategy to deduction. Come solo or with friends for the games, the company and the view. The session fee includes snacks and drinks."
-notes: "Reported sessions of about Rs 350-450 including snacks and drinks (Times of India)."
+notes: ""
 ```
 
 ## Karnataka
@@ -773,7 +773,7 @@ icon_url: "https://meeple.in/uploads/logos/c260aef5-cf16-4976-845f-afa4c14ec530.
 hero_image_url: ""
 founder_or_owner: "Akshatha Kadaba (co-founder, Deccan Herald)"
 blurb: "One of Bengaluru's best-known board game cafes: 200+ games, game masters, a full veg menu, and late-night Game Nights Saturdays."
-notes: "Reported pricing: about Rs 100-180 per person per hour, Rs 500 day pass (Google reviews, varies by branch and day)."
+notes: ""
 ```
 
 <a id="the-boardgame-den"></a>
@@ -885,7 +885,7 @@ icon_url: ""
 hero_image_url: ""
 founder_or_owner: "Vale Prasadh (founder, Deccan Herald)"
 blurb: "A homely HSR venue with about 600 games and themed game nights (flora and fauna, food, resource building) that book out within hours."
-notes: "Reported Rs 150 per person per hour; pre-booking recommended (Google reviews)."
+notes: "Pre-booking recommended (Google reviews)."
 ```
 
 <a id="now-boarding-cafe-terminal-2-hsr-layout"></a>
@@ -1082,7 +1082,7 @@ icon_url: ""
 hero_image_url: ""
 founder_or_owner: "Bharti (owner, per Google reviews)"
 blurb: "A creative Koramangala cafe mixing board games with clay art, painting workshops and an easy join-any-table vibe."
-notes: "Reviews mention a Rs 100 food coupon included with play."
+notes: "Reviews mention a food coupon included with play."
 ```
 
 <a id="keyples-klub"></a>
@@ -1138,7 +1138,7 @@ icon_url: "https://meeple.in/uploads/logos/55962414-60c3-4aab-8b31-55b8eaa5690f.
 hero_image_url: ""
 founder_or_owner: "Akshatha Kadaba (co-founder, Deccan Herald)"
 blurb: "The west Bengaluru branch of Board 4 Bored, with the same big library, rules-teaching staff and family-friendly menu."
-notes: "Reported pricing: Rs 80/hr weekdays, Rs 100/hr weekends, group discounts (Google reviews)."
+notes: "Group discounts reported (Google reviews)."
 ```
 
 <a id="board-game-inc"></a>
@@ -1564,7 +1564,7 @@ icon_url: "https://www.google.com/s2/favicons?domain=theboardgamelounge.in&sz=12
 hero_image_url: ""
 founder_or_owner: "Arjun Sukumaran and Chitra Appasami (Deccan Herald / LBB)"
 blurb: "Chennai's first cafe dedicated to modern tabletop games (opened 2019), born out of the Chennai Board Gamers community. Hobbyist-minded, with hosts who teach and a small menu (the brownie is a favourite)."
-notes: "Book ahead. Reported Rs 300 per person (Google reviews)."
+notes: "Book ahead."
 ```
 
 <a id="agh-antique-gaming-house"></a>
@@ -1620,7 +1620,7 @@ icon_url: "https://www.google.com/s2/favicons?domain=theboardroomindia.com&sz=12
 hero_image_url: "https://framerusercontent.com/assets/CUEsTYx1LggT4LUUwoYDVKmp68.png"
 founder_or_owner: "Sriram Mahalingam, Varun and Shravan (co-founders)"
 blurb: "The Board Room's Anna Nagar branch, with its own kitchen, game gurus and quiz nights."
-notes: "Reported entry Rs 100 weekdays / Rs 150 weekends (Google reviews)."
+notes: ""
 ```
 
 <a id="play-bae-cafe-besant-nagar"></a>
@@ -1676,7 +1676,7 @@ icon_url: "https://meeple.in/uploads/logos/8219570d-bf39-4be0-b99f-0a9fdbabca62.
 hero_image_url: ""
 founder_or_owner: ""
 blurb: "200+ games from solo to 30+ player party games, plus puzzles and short eats, a short walk from Elliot's Beach."
-notes: "Entry Rs 150 (meeple.in)."
+notes: ""
 ```
 
 <a id="gameistry-entertainment"></a>
@@ -2125,7 +2125,7 @@ icon_url: ""
 hero_image_url: ""
 founder_or_owner: "Senthilnathan C and Subhatra Priyadarshini (co-founders, The News Minute / GoTN)"
 blurb: "Chennai's first puzzle lounge (opened Feb 2020): about 1200 jigsaws and logic puzzles plus 400 board games, an in-house mini cafe, and very family-friendly."
-notes: "Reported Rs 250 per person for 2 hours (Google reviews / GoTN)."
+notes: ""
 ```
 
 <a id="play-bae-cafe-thoraipakkam"></a>
@@ -2546,7 +2546,7 @@ icon_url: ""
 hero_image_url: ""
 founder_or_owner: ""
 blurb: "A T. Nagar board game cafe with 150+ games, in-house food and a co-working space."
-notes: "Board gaming is Rs 120 per person for 1 hour or Rs 220 for 2 hours on weekdays; Rs 150 and Rs 250 on weekends (official site)."
+notes: ""
 ```
 
 ## Puducherry
@@ -2632,7 +2632,7 @@ icon_url: ""
 hero_image_url: ""
 founder_or_owner: ""
 blurb: "A third-floor sports cafe with a Board Games House of 100+ games, plus pool and card games."
-notes: "Part of Amity Sky Bistro and Nightlife. Entry was listed at Rs 149 on District."
+notes: "Part of Amity Sky Bistro and Nightlife."
 ```
 
 ## Kerala
