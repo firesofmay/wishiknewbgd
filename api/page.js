@@ -3,8 +3,13 @@ import { logSearch } from '../lib/search_log.js';
 import { renderPage, notFound } from '../lib/render.js';
 import { counts, todayIST, isListedEvent } from '../lib/model.js';
 import { cafeAliasRedirect } from '../lib/community.js';
+import { withRequestHost, isTrackedHost, requestHost } from '../lib/site_config.js';
 
-export default async function handler(req, res) {
+export default function handler(req, res) {
+  return withRequestHost(req, () => handle(req, res));
+}
+
+async function handle(req, res) {
   const p = String(req.query.p || 'index').replace(/\.html$/, '');
   const slug = req.query.slug ? String(req.query.slug) : '';
   const t0 = Date.now();
@@ -46,7 +51,7 @@ export default async function handler(req, res) {
     let html = renderPage(p, data, extra), status = 200;
     if (!html) { html = notFound(counts(data)); status = 404; }
     // Anonymous search log for the /search page. Skipped for crawlers and for searches the dialog already logged (s=d).
-    if (p === 'search' && status === 200 && extra.q && req.method === 'GET' && req.query.s !== 'd' && !/bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit/i.test(String(req.headers['user-agent'] || ''))) {
+    if (p === 'search' && status === 200 && extra.q && req.method === 'GET' && req.query.s !== 'd' && isTrackedHost(requestHost(req)) && !/bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit/i.test(String(req.headers['user-agent'] || ''))) {
       await logSearch({ q: extra.q, n: extra.found, type: extra.foundType, src: 'page' }, ipHash(req));
     }
     res.setHeader('Content-Type', 'text/html; charset=utf-8');

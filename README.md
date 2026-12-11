@@ -10,6 +10,13 @@ The older working folder had many past versions, screenshots, and private files.
 
 Unpublished guide drafts, launch post drafts, the unpublished creators and conventions research, the deploy log (`DEPLOY_LOG.md`) and the Resend setup notes (`NOTES_resend.md`) live in the private repo `firesofmay/wishiknewbgd-drafts`, not here. They were also scrubbed from this repo's history.
 
+## Releasing and maintenance
+
+- [docs/RELEASING.md](docs/RELEASING.md): preview and test a change, run migrations, deploy, verify, update the sitemap, search and llms.txt mappings, ping IndexNow, and record the release.
+- [docs/MAINTENANCE.md](docs/MAINTENANCE.md): weekly checks of analytics, searches, recordings, indexing, links, events and stale entries.
+- Configurable IDs (Clarity project id, Google and Bing verification) live in `lib/site_config.js` or in environment variables of the same name. They only take effect on wishiknewbgd.com and www.wishiknewbgd.com. Forks should set their own values or leave them empty.
+- What the live site collects is described on the [privacy page](https://wishiknewbgd.com/privacy).
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Cafe, event and maker listings are facts collected from official sources and linked back to them. Logos and images belong to their owners and are used with credit.
@@ -28,6 +35,8 @@ The site itself sits at the repo root (this used to live in a local folder calle
 - `vercel.json` - routes, redirects, headers, and the 12 function mappings.
 - `dev.mjs` - local server (port 8774). Not deployed.
 - `docs/site-readme.md` - earlier technical notes for this codebase.
+- `docs/RELEASING.md` - how to preview, test, migrate, deploy and verify a release.
+- `docs/MAINTENANCE.md` - the weekly upkeep checklist.
 - `design_handoff/` - original design tokens, HTML, icons, and screen mockups.
 
 ## How data flows

@@ -1,0 +1,79 @@
+# Releasing
+
+This guide is for anyone who ships a change to the live site, https://wishiknewbgd.com. It describes the steps in order. Nothing goes to production until the project owner has approved that release.
+
+## Before you start
+
+- Work on a branch, not on `main`. Name it for the change, for example `preview/v36.17-short-name`.
+- Build on top of the latest production code. Check that `main` has not moved since you started.
+- Keep secrets out of the repo. Tokens live in Vercel environment variables or in a local, gitignored `secrets/` folder.
+- Follow the house rules in the [README](../README.md#house-rules): English or Hinglish only, no em dashes or en dashes, no personal contact details, official images only.
+- The Hobby plan allows 12 serverless functions. Do not add a new file under `api/`; route new endpoints through an existing function.
+
+## 1. Build a preview
+
+- Make a preview deployment of your branch. A preview never changes the live site.
+- Preview deployments show a "Draft preview only" banner and are marked noindex.
+- Analytics, session recording, the search log and the search engine verification tags only load when the request host is `wishiknewbgd.com` or `www.wishiknewbgd.com`. Previews and forks do not load them. To check that they render, run the site locally and send the live host name:
+
+  `curl -H "Host: wishiknewbgd.com" http://127.0.0.1:8774/`
+
+## 2. Test the preview on desktop and mobile
+
+- Open every page you changed, plus the home page, one section page and one entry page.
+- Check desktop (about 1280 px wide) and mobile (about 390 px wide). Take screenshots of anything visual.
+- Try search: open the dialog with Ctrl K or Cmd K, type a few queries, and check `/search?q=`.
+- Check that links, images, the menu and forms still work.
+- Check the browser console for errors.
+
+## 3. Update the mappings on every release
+
+Whenever pages or entries are added, changed or removed, check that the discovery files and page metadata still match the site:
+
+- **Sitemap:** `/sitemap.xml` lists every public page, and every URL has a `<lastmod>`. New pages must be added. Removed pages must disappear.
+- **Search index:** `/search-index.json` is built from the approved data on request, so it updates by itself. After content changes, search for a new or renamed entry and confirm it shows up in the dialog and on `/search?q=`.
+- **llms.txt:** `/llms.txt` and `/llms-full.txt` are also built from the approved data. Open both and check that new sections or guides are listed and counts look right.
+- **City aliases and tags:** if entries use a new city spelling, add it to `CITY_ALIASES` in `js/search.js`. Check that new tags are useful and spelled consistently.
+- **Page metadata:** every new public page needs a unique `<title>`, a meta description, a canonical link, Open Graph tags and JSON-LD where it fits (for example an Event or Person). Canonical links must point at the page itself.
+
+A quick audit: fetch `/sitemap.xml`, then fetch every URL in it and compare titles, descriptions, canonicals and lastmod values.
+
+## 4. Migrations
+
+Only needed when the change touches the database.
+
+1. Add the migration as `lib/migrate_vNN.js` and wire it into `api/admin/migrate.js`, including the guard that refuses a real run outside production.
+2. Dry run it first: `POST /api/admin/migrate` with `Authorization: Bearer <token>`, header `x-migration: vNN` and `x-dry-run: 1`. Read the plan and check for conflicts.
+3. After the owner approves, run it for real on production, without the dry run header.
+4. Run the dry run again to confirm nothing is left to do. Migrations should be safe to run more than once.
+
+Preview deployments share the production database, so never run a real migration from a preview.
+
+## 5. Get approval and deploy
+
+- Show the preview link, what changed and the test results to the project owner.
+- Deploy to production only after the owner approves that release in writing.
+- Deploy the same files that were tested on the preview.
+
+## 6. Verify live
+
+- Open the live site and repeat the key checks from step 2, on desktop and mobile.
+- Check that `/sitemap.xml`, `/robots.txt`, `/llms.txt` and `/llms-full.txt` return 200.
+- If the release changed tracking or verification tags, check the page source of the live home page.
+
+## 7. Tell search engines
+
+After the live site is verified, tell IndexNow which URLs changed:
+
+- `node scripts/indexnow.mjs --since 2026-12-12` sends URLs whose sitemap `lastmod` is on or after that date.
+- `node scripts/indexnow.mjs --url /some-page` sends specific paths.
+- `node scripts/indexnow.mjs --all` sends every URL in the sitemap.
+- Add `--dry` to see what would be sent.
+
+The IndexNow key is public by design and is served as a key file at the site root.
+
+## 8. Record the release
+
+- Fast-forward `main` to the released commit.
+- Record the production file tree and update `scripts/known_shas.json`, so the next deploy only uploads changed files.
+- Write down what was released, what was verified and anything left open.

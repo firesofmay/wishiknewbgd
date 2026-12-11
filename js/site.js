@@ -21,7 +21,7 @@
   var menu=$('#menu');$$('[data-open-menu]').forEach(function(a){a.addEventListener('click',function(e){if(openDlg(menu))e.preventDefault();});});
   var sd=$('#sdlg'),sq=$('#sq'),sres=$('#sres'),shint=$('#shint'),sstat=$('#sstat'),sel=-1,seq=0,SP=null,SM=null,loading=null,cur=null,logT=0;
   // Anonymous search log: query text, result count and clicked path only. No cookies, no ids. Skipped on admin and edit pages.
-  var noLog=/^\/(admin|edit)(\/|$)/.test(location.pathname);
+  var noLog=/^\/(admin|edit)(\/|$)/.test(location.pathname)||!/^(www\.)?wishiknewbgd\.com$/.test(location.hostname);
   function slog(o){if(noLog)return;try{var b=JSON.stringify(o);if(navigator.sendBeacon&&navigator.sendBeacon('/api/search-log',new Blob([b],{type:'application/json'})))return;fetch('/api/search-log',{method:'POST',headers:{'Content-Type':'application/json'},body:b,keepalive:true}).catch(function(){});}catch(e){}}
   function flush(){clearTimeout(logT);if(!cur||cur.sent||cur.q.length<2)return;cur.sent=true;slog({q:cur.q,n:cur.n,type:'',src:'dialog'});}
   function clicked(a){if(!a||!cur)return;flush();if(a.id==='sr-all')return;var u;try{u=new URL(a.href,location.href);}catch(e){return;}if(u.origin!==location.origin)return;slog({q:cur.q,n:cur.n,type:'',src:'dialog',click:(u.pathname+u.search+u.hash).slice(0,199)});}
