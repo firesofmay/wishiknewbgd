@@ -24,7 +24,7 @@ export default async function handler(req, res) {
         from submissions s left join entries e on e.id = s.entry_id where s.status = 'approved' and s.reviewed_at is not null order by s.reviewed_at desc limit 60`);
       extra.changes = rows;
     }
-    if (p === 'search') extra.q = String(req.query.q || '').slice(0, 100);
+    if (p === 'search') { extra.q = String(req.query.q || '').slice(0, 100); extra.type = String(req.query.type || '').slice(0, 30); }
     if (p === 'cafes' && slug) {
       const to = cafeAliasRedirect(slug);
       if (to) {

@@ -106,6 +106,23 @@ dialog::backdrop{background:rgba(29,26,23,.5)}
 .sres a:hover,.sres a[aria-selected="true"]{background:#F3EEE3}
 .sres .ico{width:28px;height:28px}
 .sres small{display:block;color:#5A5249;font-size:13px}
+.sres a{align-items:flex-start}
+.sres .ico{flex:none;margin-top:2px}
+.sres .ico.all{background:#5A5249}
+.sres .rt{flex:1;min-width:0}
+.sres .rt b{display:block;overflow-wrap:anywhere}
+.sres .rt small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.sres mark{background:#F6E3A8;color:inherit;border-radius:2px;padding:0 1px}
+.tchip{flex:none;align-self:flex-start;margin-top:2px;font-size:11px;line-height:1;padding:4px 7px;border:1px solid #D9D0BE;border-radius:999px;background:#FBF9F4;color:#5A5249;white-space:nowrap}
+.sres-note{font-size:13px;padding:4px 8px}
+.skeys{display:flex;gap:16px;font-size:12px;margin:0}
+.skeys kbd{font:inherit;font-size:11px;border:1px solid #D9D0BE;border-radius:3px;padding:0 4px;background:#F3EEE3}
+@media (hover:none),(max-width:640px){.skeys{display:none}.sdlg{margin-top:12px}.sdlg-in{max-height:calc(100dvh - 24px);padding:12px}.tchip{font-size:10px;padding:3px 6px}}
+.tchips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tchips a{font-size:14px;padding:6px 12px;min-height:36px;display:inline-flex;align-items:center;gap:6px;border:1px solid #D9D0BE;border-radius:999px;text-decoration:none;color:#1D1A17;background:#FBF9F4}
+.tchips a span{color:#5A5249;font-size:12px}
+.tchips a[aria-current="true"]{background:#1D1A17;color:#FBF9F4;border-color:#1D1A17}
+.tchips a[aria-current="true"] span{color:#D9D0BE}
 
 /* layout */
 main{display:block}

@@ -1,6 +1,7 @@
 import crypto from 'node:crypto';
 import { allApproved } from '../lib/db.js';
-import { SITE, SEC, entryUrl, searchIndex, todayIST, isListedEvent } from '../lib/model.js';
+import { SITE, SEC, entryUrl, todayIST, isListedEvent, counts } from '../lib/model.js';
+import { searchIndexFor } from '../lib/render.js';
 import { cafeSitemapUrls } from '../lib/community.js';
 
 // GET /search-index.json (minimal fields for Ctrl/Cmd K search) and /sitemap.xml (f=sitemap).
@@ -23,7 +24,7 @@ export default async function handler(req, res) {
       res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=300, stale-while-revalidate=86400');
       res.setHeader('Content-Type', 'application/json; charset=utf-8');
       res.setHeader('X-Robots-Tag', 'noindex');
-      return res.status(200).send(JSON.stringify(searchIndex(d)));
+      return res.status(200).send(JSON.stringify(searchIndexFor(d, counts(d))));
     }
     res.setHeader('Cache-Control', 'private, no-store');
     res.setHeader('X-Robots-Tag', 'noindex');
