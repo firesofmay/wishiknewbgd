@@ -1,9 +1,15 @@
 import { q, requireToken } from '../../lib/db.js';
+import { searchReport } from '../../lib/search_log.js';
 
 // GET /api/admin/digest?since=2026-11-23T00:00:00Z   (header: Authorization: Bearer <DIGEST_TOKEN>; read only)
+// GET /api/admin/digest?view=search&days=7[&env=production&limit=25]   anonymous search log: top queries, zero-result queries, top clicked pages
 export default async function handler(req, res) {
   if (!requireToken(req, res, ['DIGEST_TOKEN', 'ADMIN_TOKEN'])) return;
   if (req.method !== 'GET') return res.status(405).json({ error: 'Use GET.' });
+  if (req.query.view === 'search') {
+    try { return res.status(200).json(await searchReport(req.query.days, req.query.env === 'preview' ? 'preview' : String(req.query.env || 'production').replace(/[^a-z]/g, '') || 'production', req.query.limit)); }
+    catch (e) { console.error('search report failed', e && e.message); return res.status(200).json({ error: 'The search log table is not there yet. Run the v36.16 migration on production first.', days: Number(req.query.days) || 7 }); }
+  }
   const d = req.query.since ? new Date(String(req.query.since)) : new Date(Date.now() - 864e5);
   if (isNaN(d)) return res.status(400).json({ error: 'since should be an ISO date.' });
   const since = d.toISOString();

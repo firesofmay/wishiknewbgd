@@ -374,11 +374,23 @@
       "destination": "/api/data?f=index"
     },
     {
+      "source": "/llms.txt",
+      "destination": "/api/data?f=llms"
+    },
+    {
+      "source": "/llms-full.txt",
+      "destination": "/api/data?f=llmsfull"
+    },
+    {
+      "source": "/api/search-log",
+      "destination": "/api/data?f=slog"
+    },
+    {
       "source": "/:p(indian-games|indian-designers|artists-and-illustrators|publishers-and-makers|make-your-game|where-to-buy|events|groups|creators|world-publishers|world-designers)/:slug",
       "destination": "/api/page?p=:p&slug=:slug"
     },
     {
-      "source": "/:p(indian-games|indian-designers|artists-and-illustrators|publishers-and-makers|make-your-game|where-to-buy|events|groups|creators|world-publishers|world-designers|india|meet-people|world|start-here|about|changes|whats-new|search|submit|edit|admin|menu)",
+      "source": "/:p(indian-games|indian-designers|artists-and-illustrators|publishers-and-makers|make-your-game|where-to-buy|events|groups|creators|world-publishers|world-designers|india|meet-people|world|start-here|about|privacy|changes|whats-new|search|submit|edit|admin|menu)",
       "destination": "/api/page?p=:p"
     },
     {

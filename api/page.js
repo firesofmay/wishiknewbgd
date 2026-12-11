@@ -1,4 +1,5 @@
-import { allApproved, q } from '../lib/db.js';
+import { allApproved, q, ipHash } from '../lib/db.js';
+import { logSearch } from '../lib/search_log.js';
 import { renderPage, notFound } from '../lib/render.js';
 import { counts, todayIST, isListedEvent } from '../lib/model.js';
 import { cafeAliasRedirect } from '../lib/community.js';
@@ -44,6 +45,10 @@ export default async function handler(req, res) {
     }
     let html = renderPage(p, data, extra), status = 200;
     if (!html) { html = notFound(counts(data)); status = 404; }
+    // Anonymous search log for the /search page. Skipped for crawlers and for searches the dialog already logged (s=d).
+    if (p === 'search' && status === 200 && extra.q && req.method === 'GET' && req.query.s !== 'd' && !/bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit/i.test(String(req.headers['user-agent'] || ''))) {
+      await logSearch({ q: extra.q, n: extra.found, type: extra.foundType, src: 'page' }, ipHash(req));
+    }
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     // Edge cache 5 minutes, then serve the old copy while a fresh one is built in the background.
     // Events stay listed for 7 days after they end, then drop at render time. js/site.js also hides rows past data-hide-after, so a stale cached copy never keeps them.
