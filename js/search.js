@@ -21,6 +21,24 @@ export function fold(s) {
 const toks = (f) => f.split(' ').filter(Boolean);
 const uniq = (a) => Array.from(new Set(a));
 
+// City names that changed or have an older spelling. Searching any name in a group also finds the others.
+// Applied at query time, so the index stays the same size. "new delhi" is folded into the Delhi group.
+export const CITY_ALIASES = [
+  ['bangalore', 'bengaluru'], ['bombay', 'mumbai'], ['gurgaon', 'gurugram'], ['calcutta', 'kolkata'],
+  ['madras', 'chennai'], ['poona', 'pune'], ['baroda', 'vadodara'], ['mysore', 'mysuru'],
+  ['trivandrum', 'thiruvananthapuram'], ['cochin', 'kochi'], ['pondicherry', 'puducherry'],
+  ['mangalore', 'mangaluru'], ['delhi', 'new delhi', 'ncr'],
+];
+const ALIAS = new Map();
+for (const g of CITY_ALIASES) { const names = uniq(g.flatMap((x) => x.split(' '))).filter((x) => x !== 'new'); for (const x of names) ALIAS.set(x, names); }
+// Other names for a query word: the rest of its city group (exact word, or a prefix of 5+ letters while typing).
+function aliasOf(w) {
+  let g = ALIAS.get(w);
+  if (!g && w.length >= 5) { const hit = CITY_ALIASES.map((x) => ALIAS.get(x[0].split(' ')[0]) || ALIAS.get(x[0])).find((names) => names.some((a) => a.startsWith(w))); if (hit) g = hit; }
+  return g ? g.filter((a) => a !== w) : [];
+}
+
+
 export function prepare(raw) {
   const docs = raw.d.map((r) => {
     const nf = fold(r[1]);
@@ -87,15 +105,17 @@ function typoScore(d, w) {
   return 0;
 }
 
-export function queryWords(q) { return uniq(toks(fold(q).trim())).slice(0, 8); }
+export function queryWords(q) { return uniq(toks(fold(q).trim()).join(' ').replace(/\bnew delhi\b/g, 'delhi').split(' ').filter(Boolean)).slice(0, 8); }
 
 // Returns { words, typo, hits: [{ i, s }] (best first), counts: { typeIndex: n } }.
 export function search(P, q) {
   const words = queryWords(q);
   if (!words.length) return { words, typo: [], hits: [], counts: {} };
-  const sc = P.docs.map((d) => words.map((w) => strictScore(d, w)));
+  const alts = words.map(aliasOf);
+  const best = (fn, d, k) => Math.max(fn(d, words[k]), ...alts[k].map((a) => fn(d, a)));
+  const sc = P.docs.map((d) => words.map((w, k) => best(strictScore, d, k)));
   const typo = words.map((w, k) => !sc.some((r) => r[k] > 0));
-  typo.forEach((t, k) => { if (t) P.docs.forEach((d, i) => { sc[i][k] = typoScore(d, words[k]); }); });
+  typo.forEach((t, k) => { if (t) P.docs.forEach((d, i) => { sc[i][k] = best(typoScore, d, k); }); });
   const whole = words.join(' ');
   const hits = [];
   P.docs.forEach((d, i) => {
@@ -108,20 +128,22 @@ export function search(P, q) {
   hits.sort((a, b) => b.s - a.s || P.docs[a.i].n.length - P.docs[b.i].n.length || (P.docs[a.i].n < P.docs[b.i].n ? -1 : 1));
   const counts = {};
   for (const h of hits) { const t = P.docs[h.i].ti; counts[t] = (counts[t] || 0) + 1; }
-  return { words, typo, hits, counts };
+  return { words, alts, typo, hits, counts };
 }
 
 const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 export const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ESC[c]);
 
 // Character ranges of text that match the query words.
-function ranges(text, words, typo, sub) {
+function ranges(text, words, typo, sub, alts) {
   const f = fold(text), out = [], re = /[^ ]+/g;
   let m;
   while ((m = re.exec(f))) {
     for (let k = 0; k < words.length; k++) {
-      const h = tokHit(m[0], words[k], typo[k], sub);
-      if (h) { out.push(h === -1 ? [m.index + m[0].indexOf(words[k]), words[k].length, k] : [m.index, h, k]); break; }
+      let h = tokHit(m[0], words[k], typo[k], sub), w = words[k];
+      // A city alias counts as the whole word.
+      for (const a of (alts && alts[k]) || []) { if (h > 0) break; if (m[0] === a || (a.length >= 5 && m[0].startsWith(a))) { h = m[0].length; w = a; } }
+      if (h) { out.push(h === -1 ? [m.index + m[0].indexOf(w), w.length, k] : [m.index, h, k]); break; }
     }
   }
   return out;
@@ -136,11 +158,11 @@ function mark(text, rs, from, to) {
   return o + esc(text.slice(at, to));
 }
 // Highlight matches in a short text such as a name.
-export function highlight(text, words, typo, sub) { return mark(text, ranges(text, words, typo, sub), 0, text.length); }
+export function highlight(text, words, typo, sub, alts) { return mark(text, ranges(text, words, typo, sub, alts), 0, text.length); }
 // A window of about max characters around the best cluster of matches, with matches marked.
-export function snippet(text, words, typo, max) {
+export function snippet(text, words, typo, max, alts) {
   max = max || 120;
-  const rs = ranges(text, words, typo, false);
+  const rs = ranges(text, words, typo, false, alts);
   if (!rs.length) return null;
   let best = rs[0][0], bestN = 0;
   for (const [s] of rs) {
@@ -163,14 +185,14 @@ function plainStart(text, max) {
 // What to show for one hit: highlighted name, a second line, the type label and the colour group.
 export function view(P, h, res) {
   const d = P.docs[h.i], ty = P.ty[d.ti];
-  const name = highlight(d.n, res.words, res.typo, true);
-  let line = snippet(d.b, res.words, res.typo, 120);
+  const name = highlight(d.n, res.words, res.typo, true, res.alts);
+  let line = snippet(d.b, res.words, res.typo, 120, res.alts);
   if (d.u.indexOf('#') > -1) {
     // A part of a page: always say which page it is from.
-    line = highlight(d.m, res.words, res.typo, false) + ' \u00b7 ' + (line || plainStart(d.b, 90));
+    line = highlight(d.m, res.words, res.typo, false, res.alts) + ' \u00b7 ' + (line || plainStart(d.b, 90));
   } else if (!line) {
     const meta = [d.m, d.t].filter(Boolean).join(' \u00b7 ');
-    const mm = meta && snippet(meta, res.words, res.typo, 120);
+    const mm = meta && snippet(meta, res.words, res.typo, 120, res.alts);
     line = mm ? mm + (d.b ? ' \u00b7 ' + plainStart(d.b, 90) : '') : (d.b ? plainStart(d.b, 120) : esc(d.m));
   }
   return { name, line, label: ty[0], group: ty[1], url: d.u };
