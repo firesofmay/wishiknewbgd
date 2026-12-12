@@ -562,3 +562,5 @@ a.is-pressed{opacity:.65}
 .guide-article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:0.95em}
 .guide-article pre code{font-size:14px}
 .home-guides{max-width:70ch}
+/* v36.19: long URLs and unbroken names wrap instead of widening the page on narrow screens */
+.ecard .bd,.ecard p.bl,.entry .info,.entry .blurb,.entry .share,.share,.entry h1,.entry .cover,.pagehead h1,.credit{overflow-wrap:anywhere}
