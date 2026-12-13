@@ -22,3 +22,7 @@ deploy_*_b64/
 og_build/
 cafes_build/
 perf/
+
+# Generated before each deploy by scripts/build_entries_snapshot.mjs (never commit)
+lib/entries_snapshot.json
+lib/entries_snapshot.json.tmp

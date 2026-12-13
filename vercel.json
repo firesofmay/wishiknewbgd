@@ -6,7 +6,8 @@
     "api/**/*.js": {
       "regions": [
         "sin1"
-      ]
+      ],
+      "includeFiles": "lib/entries_snapshot.json"
     }
   },
   "cleanUrls": true,
@@ -343,7 +344,7 @@
       "permanent": false
     },
     {
-      "source": "/lib/:f(migrate_.*|community_links\\.js)",
+      "source": "/lib/:f(migrate_.*|community_links\\.js|entries_snapshot\\.json)",
       "destination": "/404",
       "permanent": false
     }
