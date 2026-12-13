@@ -36,7 +36,7 @@ Whenever pages or entries are added, changed or removed, check that the discover
 - **City aliases and tags:** if entries use a new city spelling, add it to `CITY_ALIASES` in `js/search.js`. Check that new tags are useful and spelled consistently.
 - **Page metadata:** every new public page needs a unique `<title>`, a meta description, a canonical link, Open Graph tags and JSON-LD where it fits (for example an Event or Person). Canonical links must point at the page itself.
 
-A quick audit: fetch `/sitemap.xml`, then fetch every URL in it and compare titles, descriptions, canonicals and lastmod values.
+Keep checks light by default: fetch `/sitemap.xml` once and check a handful of URLs from it (a list page, a game, a maker, a designer) for titles, descriptions, canonicals and lastmod values. Do not fetch every URL in the sitemap on production or on a preview. Every page render can read the database, and full-site audits use up the free Neon network transfer allowance. A full-site audit is only for a release that changes many pages or the sitemap itself, and then it should run against a local copy of the site, not production.
 
 ## 4. Migrations
 
@@ -59,7 +59,7 @@ Pages and data files read the approved entries from a copy held in memory by eac
 
 ## 6. Verify live
 
-- Open the live site and repeat the key checks from step 2, on desktop and mobile.
+- Open the live site and repeat the key checks from step 2, on desktop and mobile, for the pages the release changed plus a few key pages. Spot-check about 10 URLs in total (home, a list page, a game, a maker, a designer, the sitemap, `search-index.json`, `llms.txt` and a path that should return 404) instead of scanning the whole site. If a screenshot or visual check is needed, do it on those pages only.
 - Check that `/sitemap.xml`, `/robots.txt`, `/llms.txt` and `/llms-full.txt` return 200.
 - If the release changed tracking or verification tags, check the page source of the live home page.
 
