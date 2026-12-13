@@ -61,7 +61,7 @@ Closed cafes stay in the cafe data with `status: closed`. They get a small "This
 
   The script walks this repo, skips build inputs (`content/`, `data/`, `scripts/`) and the draft or docs folders, skips unused raster fallbacks under `images/` that production never shipped, and writes a deploy body plus any new files to upload. It uses `scripts/known_shas.json` so files Vercel already has are sent as sha references only.
 - After a successful deploy, update `scripts/known_shas.json` and replace `scripts/prod_tree_dpl_8FZ8.json` (or add a new tree file) with the new production file list.
-- Migrations: `POST /api/admin/migrate` with `Authorization: Bearer <token>` and header `x-migration: vNN` (for example `v13`). The token is the `SYNC_TOKEN` or `ADMIN_TOKEN` Vercel env var. Keep it outside this repo, in a local `secrets/` folder (gitignored) or in Vercel env. Always dry-run first with `x-dry-run: 1`.
+- Migrations: `POST /api/admin/migrate` with `Authorization: Bearer <token>` and header `x-migration: vNN` (for example `v13`; required, and an unknown name gets a 400). A call is a dry run unless it sends `x-apply: 1`. The token is the `SYNC_TOKEN` or `ADMIN_TOKEN` Vercel env var. Keep it outside this repo, in a local `secrets/` folder (gitignored) or in Vercel env. Always dry-run first.
 - Helper scripts `scripts/daily_digest.sh` and `scripts/sync_sheet.sh` read tokens from `secrets/` or from `$WISHIKNEWBGD_SECRETS`. Do not put those tokens in the repo, in `.env` files that get committed, or in the remote git URL.
 - Email sending (`lib/notify.js`) is a no-op until `RESEND_API_KEY` is set in Vercel env.
 

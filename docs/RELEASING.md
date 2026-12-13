@@ -42,9 +42,9 @@ A quick audit: fetch `/sitemap.xml`, then fetch every URL in it and compare titl
 
 Only needed when the change touches the database.
 
-1. Add the migration as `lib/migrate_vNN.js` and wire it into `api/admin/migrate.js`, including the guard that refuses a real run outside production.
-2. Dry run it first: `POST /api/admin/migrate` with `Authorization: Bearer <token>`, header `x-migration: vNN` and `x-dry-run: 1`. Read the plan and check for conflicts.
-3. After the owner approves, run it for real on production, without the dry run header.
+1. Add the migration as `lib/migrate_vNN.js` and wire it into `api/admin/migrate.js` by adding its name to `MIGRATIONS`. The `x-migration` header is required and must match a known name exactly; a missing, unknown or misspelled name (for example `v36_19`) gets a 400 and nothing runs. A real run is refused outside production.
+2. Dry run it first: `POST /api/admin/migrate` with `Authorization: Bearer <token>` and header `x-migration: vNN`. A dry run is the default, so no other header is needed (`x-dry-run: 1` also works). Read the plan and check for conflicts.
+3. After the owner approves, run it for real on production by adding the header `x-apply: 1`. Without `x-apply: 1` the call stays a dry run.
 4. Run the dry run again to confirm nothing is left to do. Migrations should be safe to run more than once.
 
 Preview deployments share the production database, so never run a real migration from a preview.
