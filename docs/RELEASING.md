@@ -70,6 +70,14 @@ Steps:
    `GET /api/admin/digest?view=entries-sync` with the digest or admin token compares the snapshot in the deployment with the database on demand and returns `in_sync`, the snapshot fingerprint and build time, and the live fingerprint. `node scripts/build_entries_snapshot.mjs --check` does the same from the box.
 4. If the header or the sync view shows that the snapshot no longer matches the database, the site serves the snapshot until the next release. To publish the change sooner, release again with a rebuilt snapshot.
 
+### Backups and other release notes
+
+- Before every real migration, export the private tables: `DATABASE_URL=... node scripts/backup_private.mjs` writes `submissions` and `newsletter_subscribers` to the private backup store. They contain email addresses, so never commit or print them.
+- `scripts/release_build.py` also keeps a copy of each release snapshot in the private ops backups folder.
+- Database connections verify the server certificate (`rejectUnauthorized: true`) and give up after 5 seconds if the database cannot be reached, with a 10 second statement timeout.
+- `IP_HASH_KEY` must be set in each Vercel environment. Without it no IP hash is stored and the rate limit counts all visitors in one shared bucket.
+- Preview deployments share the production database. On a preview, `/api/submit` and `/api/subscribe` answer ok and save nothing.
+
 ## 5. Get approval and deploy
 
 - Show the preview link, what changed and the test results to the project owner.
