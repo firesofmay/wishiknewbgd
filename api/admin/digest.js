@@ -3,12 +3,12 @@ import { searchReport } from '../../lib/search_log.js';
 
 // GET /api/admin/digest?since=2026-11-23T00:00:00Z   (header: Authorization: Bearer <DIGEST_TOKEN>; read only)
 // GET /api/admin/digest?view=search&days=7[&env=production&limit=25]   anonymous search log: top queries, zero-result queries, top clicked pages
-// GET /api/admin/digest?view=entries-sync   is the entries copy this instance serves the same as the database right now? (snapshot fingerprint, held fingerprint, live fingerprint, source)
+// GET /api/admin/digest?view=entries-sync   does the snapshot this deployment carries match the database right now? (snapshot fingerprint and build time, live fingerprint). Also compare X-Entries-Ver on a public page.
 export default async function handler(req, res) {
   if (!requireToken(req, res, ['DIGEST_TOKEN', 'ADMIN_TOKEN'])) return;
   if (req.method !== 'GET') return res.status(405).json({ error: 'Use GET.' });
   if (req.query.view === 'entries-sync') {
-    try { const st = await entriesSyncStatus(); res.setHeader('X-Entries-Source', st.held ? st.held.source : 'none'); return res.status(200).json(st); }
+    try { const st = await entriesSyncStatus(); return res.status(200).json(st); }
     catch (e) { return res.status(200).json({ in_sync: false, error: String(e && e.message || e) }); }
   }
   if (req.query.view === 'search') {

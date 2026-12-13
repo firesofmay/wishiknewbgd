@@ -1,5 +1,4 @@
-import crypto from 'node:crypto';
-import { allApproved } from '../lib/db.js';
+import { allApproved, setEntriesVersionHeader, tokenMatchesAny } from '../lib/db.js';
 import { SITE, SEC, entryUrl, todayIST, isListedEvent, counts } from '../lib/model.js';
 import { searchIndexFor } from '../lib/render.js';
 import { cafeSitemapUrls } from '../lib/community.js';
@@ -14,21 +13,17 @@ import { WHATS_NEW } from '../lib/whats_new.js';
 // they return 404, and with one they are sent no-store (never cached at the edge).
 // Kept in one function: the Hobby plan allows 12 functions per deployment.
 const csvCell = (v) => { const s = Array.isArray(v) ? v.map((x) => (Array.isArray(x) ? x.join(' | ') : x)).join('; ') : String(v ?? ''); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
-function internal(req) {
-  const auth = String(req.headers.authorization || '');
-  const got = auth.startsWith('Bearer ') ? auth.slice(7).trim() : '';
-  return ['SYNC_TOKEN', 'DIGEST_TOKEN', 'ADMIN_TOKEN'].some((n) => { const want = process.env[n]; return Boolean(want && got && got.length === want.length && crypto.timingSafeEqual(Buffer.from(got), Buffer.from(want))); });
-}
 export default async function handler(req, res) {
   const f = String(req.query.f || 'json');
   if (f === 'sitemap') return sitemap(req, res);
   if (f === 'slog') return handleLog(req, res);
   if (f === 'llms' || f === 'llmsfull') return llms(req, res, f === 'llmsfull');
-  if (f !== 'index' && !internal(req)) { res.setHeader('Cache-Control', 'no-store'); return res.status(404).json({ error: 'Not found.' }); }
+  if (f !== 'index' && !tokenMatchesAny(req, ['SYNC_TOKEN', 'DIGEST_TOKEN', 'ADMIN_TOKEN'])) { res.setHeader('Cache-Control', 'no-store'); return res.status(404).json({ error: 'Not found.' }); }
   try {
     const d = await allApproved();
+    await setEntriesVersionHeader(res);
     if (f === 'index') {
-      res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=300, stale-while-revalidate=86400');
+      res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800');
       res.setHeader('Content-Type', 'application/json; charset=utf-8');
       res.setHeader('X-Robots-Tag', 'noindex');
       return res.status(200).send(JSON.stringify(searchIndexFor(d, counts(d))));
@@ -58,8 +53,9 @@ export default async function handler(req, res) {
 async function llms(req, res, full) {
   try {
     const d = await allApproved();
+    await setEntriesVersionHeader(res);
     res.setHeader('Content-Type', 'text/plain; charset=utf-8');
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800');
     return res.status(200).send(buildLlms(d, full));
   } catch (e) {
     console.error('llms failed', e && e.message);
@@ -70,6 +66,7 @@ async function llms(req, res, full) {
 async function sitemap(req, res) {
   try {
     const d = await allApproved();
+    await setEntriesVersionHeader(res);
     const urls = ['/', '/start-here', '/india', '/meet-people', '/world', '/about', '/privacy', '/changes', '/whats-new', '/submit', '/guides', '/guides/ai-playtest'];
     for (const key of Object.keys(SEC)) { urls.push(`/${SEC[key].path}`); for (const e of d[key]) { if (key === 'events' && !isListedEvent(e, todayIST())) continue; urls.push(entryUrl(key, e)); } }
     urls.push(...cafeSitemapUrls());
@@ -90,7 +87,7 @@ async function sitemap(req, res) {
     const lastmod = (u) => { const key = Object.keys(SEC).find((k) => u.startsWith(`/${SEC[k].path}/`)); const e = key && d[key].find((x) => u === entryUrl(key, x)); if (u.startsWith('/community/cafes/')) return '<lastmod>2026-11-24</lastmod>'; const m = e ? full(e.last_checked) : pageMod(u); return m ? `<lastmod>${m}</lastmod>` : ''; };
     const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE}${u}</loc>${lastmod(u)}</url>`).join('\n')}\n</urlset>\n`;
     res.setHeader('Content-Type', 'application/xml; charset=utf-8');
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800');
     return res.status(200).send(xml);
   } catch (e) {
     console.error('sitemap failed', e && e.message);

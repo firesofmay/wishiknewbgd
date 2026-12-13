@@ -49,17 +49,26 @@ Only needed when the change touches the database.
 
 Preview deployments share the production database, so never run a real migration from a preview.
 
-Pages and data files read the approved entries from a copy held in memory by each server instance. The copy is checked against a small database fingerprint at most every `ENTRIES_CHECK_SECONDS` (default 60; `0` checks on every request), and the full table is pulled again only when the fingerprint changes. This keeps Neon network transfer low. After a migration, a warm instance can serve the old data for up to that long, so wait a minute (or add a cache-busting query string) before verifying a release.
+Pages and data files read the approved entries from a copy held in memory by each server instance. How that copy is filled depends on whether the deployment carries a valid entries snapshot (see below).
 
 ### Entries snapshot (every deploy)
 
-A cold server instance used to pull the whole entries table (about 0.25 MB) from Neon. To avoid that, each deployment carries a snapshot of the approved entries and their fingerprint, and a cold start seeds its in-memory copy from it, then runs the normal fingerprint check on the first request. The table is pulled only if the fingerprint no longer matches. The snapshot is generated, never committed (it is in `.gitignore`, and `/lib/entries_snapshot.json` redirects to the 404 page).
+Each deployment carries a snapshot of the approved entries and their fingerprint. It is generated at release time and never committed (it is in `.gitignore`, and `/lib/entries_snapshot.json` redirects to the 404 page). Content changes ship with the Tuesday and Friday releases, and each release carries a fresh snapshot, so a valid snapshot is treated as the truth:
 
-1. Right before building the deploy body, run `DATABASE_URL=... node scripts/build_entries_snapshot.mjs` (read only). If it fails it removes any old snapshot and the deploy simply behaves as before.
-2. Build and upload the deploy body from the working copy as usual; `lib/entries_snapshot.json` is included like any other file under `lib/`. Run a migration only after the deploy, then wait for the next check as above.
-3. After the deploy, check sync: `GET /api/admin/digest?view=entries-sync` with the digest or admin token. It returns `in_sync`, the snapshot fingerprint and build time, the fingerprint held by the instance, the live database fingerprint and which source it holds (`snapshot` or `database`). `node scripts/build_entries_snapshot.mjs --check` compares the file with the database from the box.
-4. A snapshot that is older than the database (for example after an approved edit or a migration) is harmless: the first request sees a different fingerprint and loads the latest rows. It only means that cold starts pull the table again until the next deploy. Rebuild the snapshot at each Tuesday and Friday release, or after any migration if you want the saving back sooner.
-5. Set `ENTRIES_SNAPSHOT=off` to ignore the snapshot without a redeploy.
+- The instance serves the snapshot and never reads the entries from the database. There is no periodic check.
+- A change made to the database (an approved submission, an admin edit or delete, a migration, the sheet sync) goes live with the next release, when a new snapshot is built. It does not show up before that, except in the database fallback mode below.
+- If the snapshot is missing, unreadable or tampered with, or `ENTRIES_SNAPSHOT=off` is set, the instance falls back to the database: it loads the table once and re-checks a small fingerprint every `ENTRIES_CHECK_SECONDS` seconds (default 60). This mode uses much more Neon transfer and keeps Neon awake, so a production release must not ship without a snapshot.
+
+Steps:
+
+1. Build the deploy body with `scripts/release_build.py`. It checks out the release commit in a clean temporary worktree, builds the snapshot there, refuses to continue if the snapshot is missing or invalid (always for production), and writes the body:
+   `python3 scripts/release_build.py <commit> production <out_dir> scripts/prod_tree_<latest>.json --from-rows=<rows.json>`
+   (`--db` instead of `--from-rows` reads the database with `DATABASE_URL`. The rows file is the result of one SQL statement that returns the approved rows plus the count and fingerprint on every row.)
+2. Upload and deploy as usual.
+3. After the deploy, check sync. Public pages, the sitemap, search index, llms files and the calendar send an `X-Entries-Ver` header with the fingerprint of the entries they serve. Compare it with the live database fingerprint:
+   `curl -sI https://wishiknewbgd.com/indian-games | grep -i x-entries-ver`
+   `GET /api/admin/digest?view=entries-sync` with the digest or admin token compares the snapshot in the deployment with the database on demand and returns `in_sync`, the snapshot fingerprint and build time, and the live fingerprint. `node scripts/build_entries_snapshot.mjs --check` does the same from the box.
+4. If the header or the sync view shows that the snapshot no longer matches the database, the site serves the snapshot until the next release. To publish the change sooner, release again with a rebuilt snapshot.
 
 ## 5. Get approval and deploy
 

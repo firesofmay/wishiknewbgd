@@ -1,4 +1,4 @@
-import { allApproved, q, ipHash } from '../lib/db.js';
+import { allApproved, q, ipHash, setEntriesVersionHeader } from '../lib/db.js';
 import { logSearch } from '../lib/search_log.js';
 import { renderPage, notFound } from '../lib/render.js';
 import { counts, todayIST, isListedEvent } from '../lib/model.js';
@@ -44,7 +44,7 @@ async function handle(req, res) {
       const e = data.events.find((x) => x._slug === slug);
       if (e && !isListedEvent(e, todayIST())) {
         res.setHeader('Location', '/events');
-        res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=300, stale-while-revalidate=600');
+        res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800');
         return res.status(302).end();
       }
     }
@@ -55,9 +55,13 @@ async function handle(req, res) {
       await logSearch({ q: extra.q, n: extra.found, type: extra.foundType, src: 'page' }, ipHash(req));
     }
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
+    await setEntriesVersionHeader(res); // fingerprint of the entries served, for the sync check
     // Edge cache 5 minutes, then serve the old copy while a fresh one is built in the background.
     // Events stay listed for 7 days after they end, then drop at render time. js/site.js also hides rows past data-hide-after, so a stale cached copy never keeps them.
-    res.setHeader('Cache-Control', status !== 200 || ['admin', 'edit', 'search'].includes(p) ? 'no-store' : 'public, max-age=0, s-maxage=300, stale-while-revalidate=86400');
+    // Edge cache for a day, then serve the old copy while a fresh one is built in the background. Entries only change with a release, and every deploy purges the edge cache.
+    // Unknown paths (404) are cached for an hour, so scanners do not invoke the function on every hit. Admin, edit and search pages are never cached.
+    const cache = ['admin', 'edit', 'search'].includes(p) ? 'no-store' : status === 404 ? 'public, max-age=0, s-maxage=3600' : status !== 200 ? 'no-store' : 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800';
+    res.setHeader('Cache-Control', cache);
     res.setHeader('Server-Timing', `db;dur=${tDb - t0}, extra;dur=${tQ - tDb}, render;dur=${Date.now() - tQ}, region;desc=${process.env.VERCEL_REGION || 'local'}`);
     return res.status(status).send(html);
   } catch (e) {

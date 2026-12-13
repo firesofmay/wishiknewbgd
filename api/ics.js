@@ -1,4 +1,4 @@
-import { allApproved } from '../lib/db.js';
+import { allApproved, setEntriesVersionHeader } from '../lib/db.js';
 import { SITE, entryUrl, todayIST, announcedName } from '../lib/model.js';
 
 // GET /events.ics (all events with announced dates) or /events.ics?e=<slug> (one event).
@@ -20,9 +20,10 @@ export default async function handler(req, res) {
         `SUMMARY:${esc(announcedName(e))}`, `LOCATION:${esc([e.venue, e.city].filter(Boolean).join(', '))}`, `DESCRIPTION:${esc(`${e.blurb || ''}\nCheck the event link before you travel: ${e.url || url}\nOn Wish I Knew: ${url}`)}`, `URL:${url}`, 'END:VEVENT');
     }
     lines.push('END:VCALENDAR');
+    await setEntriesVersionHeader(res);
     res.setHeader('Content-Type', 'text/calendar; charset=utf-8');
     res.setHeader('Content-Disposition', `inline; filename="${one ? one : 'events'}.ics"`);
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=300, stale-while-revalidate=600');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800');
     return res.status(200).send(lines.map(fold).join('\r\n') + '\r\n');
   } catch (e) {
     console.error('ics failed', e && e.message);

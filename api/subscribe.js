@@ -7,6 +7,8 @@ export default async function handler(req, res) {
   const b = readBody(req);
   if (!b) return res.status(400).json({ error: 'Could not read the form.' });
   if (isBot(b)) return res.status(200).json({ ok: true });
+  // Preview deployments share the production database, so they answer ok without saving anything.
+  if (process.env.VERCEL_ENV === 'preview') return res.status(200).json({ ok: true, preview: true });
   const email = String(b.email || '').trim().toLowerCase().slice(0, 200);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return res.status(400).json({ error: 'Please enter a valid email address.' });
   const hash = ipHash(req);
