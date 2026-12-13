@@ -49,6 +49,8 @@ Only needed when the change touches the database.
 
 Preview deployments share the production database, so never run a real migration from a preview.
 
+Pages and data files read the approved entries from a copy held in memory by each server instance. The copy is checked against a small database fingerprint at most every `ENTRIES_CHECK_SECONDS` (default 60; `0` checks on every request), and the full table is pulled again only when the fingerprint changes. This keeps Neon network transfer low. After a migration, a warm instance can serve the old data for up to that long, so wait a minute (or add a cache-busting query string) before verifying a release.
+
 ## 5. Get approval and deploy
 
 - Show the preview link, what changed and the test results to the project owner.

@@ -63,6 +63,7 @@ Closed cafes stay in the cafe data with `status: closed`. They get a small "This
 - After a successful deploy, update `scripts/known_shas.json` and replace `scripts/prod_tree_dpl_8FZ8.json` (or add a new tree file) with the new production file list.
 - Migrations: `POST /api/admin/migrate` with `Authorization: Bearer <token>` and header `x-migration: vNN` (for example `v13`; required, and an unknown name gets a 400). A call is a dry run unless it sends `x-apply: 1`. The token is the `SYNC_TOKEN` or `ADMIN_TOKEN` Vercel env var. Keep it outside this repo, in a local `secrets/` folder (gitignored) or in Vercel env. Always dry-run first.
 - Helper scripts `scripts/daily_digest.sh` and `scripts/sync_sheet.sh` read tokens from `secrets/` or from `$WISHIKNEWBGD_SECRETS`. Do not put those tokens in the repo, in `.env` files that get committed, or in the remote git URL.
+- Database reads: the approved entries are held in memory per server instance and re-checked with a tiny fingerprint query every `ENTRIES_CHECK_SECONDS` seconds (default 60, `0` = every request). Changes show up within that time. This keeps Neon network transfer low on the free plan.
 - Email sending (`lib/notify.js`) is a no-op until `RESEND_API_KEY` is set in Vercel env.
 
 ## Local development
