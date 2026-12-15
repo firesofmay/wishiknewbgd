@@ -7,6 +7,8 @@ export const DATASETS = [
     out: 'cafes',
     expected: 119,
     required: ['id', 'name', 'category', 'city', 'state', 'google_maps_url', 'blurb'],
+    // House rule: no street addresses or phone numbers. These keys must stay empty; the area goes in city, e.g. "Bengaluru (Koramangala)".
+    empty: ['address', 'phone'],
     // Self-hosted copies of icon_url / hero_image_url (made by the image step; credit kept). Missing = placeholder.
     images: 'scripts/cafe-images.json',
     // Reviewed corrections applied before validation. Keep a reason for each; list them in the phase report.

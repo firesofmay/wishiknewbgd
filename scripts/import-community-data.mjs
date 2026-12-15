@@ -63,6 +63,7 @@ function importDataset(ds) {
   for (const e of out) {
     const where = `id ${e.id || '(none)'}`;
     for (const k of ds.required || []) if (!String(e[k] ?? '').trim()) fail(ds, where, `missing required ${k}`);
+    for (const k of ds.empty || []) if (String(e[k] ?? '').trim()) fail(ds, where, `${k} must be empty (no street addresses or phone numbers on the site)`);
     if (e.id && !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(e.id)) fail(ds, where, 'id is not a URL-safe slug');
     if (seen.has(e.id)) fail(ds, where, 'duplicate id'); seen.add(e.id);
     for (const k of ds.urls || []) if (e[k] && !/^https:\/\/[^\s]+$/.test(e[k])) fail(ds, where, `${k} must start with https: ${e[k]}`);
