@@ -7,7 +7,8 @@ Usage:
 Steps:
   1. Check out <commit> in a temporary git worktree, never the working copy, so uncommitted edits cannot ship.
   2. Build lib/entries_snapshot.json there from the database (--db uses DATABASE_URL) or from a rows file
-     (--from-rows=<file>: the rows of one SQL statement that returns the approved rows plus n and v on every row).
+     (--from-rows=<file>: the rows of one SQL statement that returns the approved rows plus n and v on every row,
+     optionally as { rows: [...], changes: [...] } to bundle the /changes list).
   3. Refuse to continue if the snapshot is missing or invalid. For production this is always fatal.
      For a preview, --allow-no-snapshot lets it continue in the database fallback mode.
   4. Run build_prod_body.py in that worktree to write the deploy body and the upload list, and check the snapshot is in it.
@@ -66,7 +67,9 @@ try:
                 problem = 'the snapshot is empty or its fingerprint does not match its rows'
             elif rows:
                 src = json.load(open(rows))
-                if snap['ver'] != str(src[0]['n']) + ':' + src[0]['v']:
+                if isinstance(src, dict):
+                    src = src.get('rows') or []
+                if not src or snap['ver'] != str(src[0]['n']) + ':' + src[0]['v']:
                     problem = 'the snapshot fingerprint differs from the rows it was built from'
         except Exception as e:
             problem = 'the snapshot is unreadable: ' + str(e)

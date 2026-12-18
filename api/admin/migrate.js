@@ -1,5 +1,6 @@
 import { q, requireToken } from '../../lib/db.js';
 import { migrateV3624 } from '../../lib/migrate_v36_24.js';
+import { migrateV3625 } from '../../lib/migrate_v36_25.js';
 
 // POST /api/admin/migrate   headers: Authorization: Bearer <SYNC_TOKEN or ADMIN_TOKEN>, x-migration: <name>, x-apply: 1 for a real run
 // x-migration is required and must be a known migration name. A missing, unknown or malformed name gets a 400 and nothing runs.
@@ -8,6 +9,7 @@ import { migrateV3624 } from '../../lib/migrate_v36_24.js';
 // Dry run is the default. A real run happens only with the header x-apply: 1 (and without x-dry-run: 1). All migrations are safe to run more than once.
 const MIGRATIONS = {
   'v36.24': migrateV3624,
+  'v36.25': migrateV3625,
 };
 
 export default async function handler(req, res) {
